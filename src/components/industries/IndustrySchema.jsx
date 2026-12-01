@@ -1,7 +1,7 @@
 // src/components/industries/IndustrySchema.jsx
 import React from "react";
 
-const SITE = "https://www.skyupdigitalsolutions.com";
+const SITE = "https://skyupdigitalsolutions.com";
 
 export default function IndustrySchema({ industry }) {
   if (!industry) return null;
