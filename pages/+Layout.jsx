@@ -8,6 +8,7 @@ import { SERVICE_META } from "@/data/services";
 import { BLOGS } from "@/data/blogs";
 import { CASE_STUDIES } from "@/data/caseStudies";
 import { INDUSTRY_META } from "@/data/industries";
+import { canonicalUrl } from "@/lib/site";
 
 // GSAP and Lenis are NOT imported at module level.
 // They used to be static imports which put them in the entry-client-routing
@@ -160,7 +161,9 @@ export default function Layout({ children }) {
     }
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) { canonical = document.createElement("link"); canonical.setAttribute("rel", "canonical"); document.head.appendChild(canonical); }
-    canonical.setAttribute("href", `https://www.skyupdigitalsolutions.com${urlPathname === "/" ? "" : urlPathname}`);
+    canonical.setAttribute("href", canonicalUrl(urlPathname));
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute("content", canonicalUrl(urlPathname));
   }, [urlPathname, config]);
 
   return <ErrorBoundary><CustomCursor />{children}</ErrorBoundary>;

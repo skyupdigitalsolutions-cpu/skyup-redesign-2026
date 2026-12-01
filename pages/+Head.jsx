@@ -3,8 +3,8 @@ import { usePageContext } from "vike-react/usePageContext";
 import { SERVICE_META } from "@/data/services";
 import { BLOGS } from "@/data/blogs";
 import { CASE_STUDIES } from "@/data/caseStudies";
+import { SITE, canonicalUrl } from "@/lib/site";
 
-const SITE = "https://www.skyupdigitalsolutions.com";
 const DEFAULT_TITLE =
   "Skyup Digital Solutions | Digital Marketing Agency in Bangalore";
 const DEFAULT_DESC =
@@ -48,12 +48,9 @@ export default function Head() {
   const ogTitle = pageTitle || DEFAULT_TITLE;
   const ogDesc = description || DEFAULT_DESC;
   const ogType = blogMatch ? "article" : "website";
-  // Canonical: trailing slash on every URL to match trailingSlash:true in +config.js.
-  // Home → https://www.skyupdigitalsolutions.com/
-  // Other → https://www.skyupdigitalsolutions.com/about/ (not /about)
-  const canonical = urlPathname === "/"
-    ? `${SITE}/`
-    : `${SITE}${urlPathname.endsWith("/") ? urlPathname : urlPathname + "/"}`;
+  // Canonical = the exact page URL (bare domain, no trailing slash).
+  // e.g. https://skyupdigitalsolutions.com/service/web-development
+  const canonical = canonicalUrl(urlPathname);
 
   return (
     <>
