@@ -2,7 +2,7 @@ import React from "react";
 import { getAuthor } from "@/data/blogs";
 
 // Site + org constants (keep in sync with AboutSeoSchema).
-const SITE = "https://www.skyupdigitalsolutions.com";
+const SITE = "https://skyupdigitalsolutions.com";
 const ORG_ID = `${SITE}/#organization`;
 const LOGO = `${SITE}/logo.png`;
 
