@@ -74,4 +74,4 @@ Disallow: /service-3d
 Disallow: /service-preview
 Disallow: /works-courtyard
 
-Sitemap: https://www.skyupdigitalsolutions.com/sitemap.xml
+Sitemap: https://skyupdigitalsolutions.com/sitemap.xml
