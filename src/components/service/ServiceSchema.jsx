@@ -1,6 +1,6 @@
 import React from "react";
 
-const SITE = "https://www.skyupdigitalsolutions.com";
+const SITE = "https://skyupdigitalsolutions.com";
 const ORG_ID = `${SITE}/#organization`;
 
 /**
