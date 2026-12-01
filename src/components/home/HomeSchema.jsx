@@ -4,7 +4,7 @@
 // AggregateRating, which cannot be substantiated (EEAT / Google fake-review risk).
 import React from "react";
 
-const SITE = "https://www.skyupdigitalsolutions.com";
+const SITE = "https://skyupdigitalsolutions.com";
 
 const schema = {
   "@context": "https://schema.org",
