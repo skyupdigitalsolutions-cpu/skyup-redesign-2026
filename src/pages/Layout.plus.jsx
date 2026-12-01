@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import ErrorBoundary from "../src/components/ErrorBoundary";
+import { canonicalUrl } from "@/lib/site";
 
 // Set as early as the module loads — before any effect runs — so the browser
 // never restores the previous scroll position on a refresh / full load.
@@ -197,10 +198,7 @@ export default function Layout({ children }) {
       canonical.setAttribute("rel", "canonical");
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute(
-      "href",
-      `https://www.skyupdigitalsolutions.com${urlPathname === "/" ? "" : urlPathname}`
-    );
+    canonical.setAttribute("href", canonicalUrl(urlPathname));
   }, [urlPathname, config]);
 
   return <ErrorBoundary>{children}</ErrorBoundary>;
