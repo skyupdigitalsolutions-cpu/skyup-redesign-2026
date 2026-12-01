@@ -4,7 +4,7 @@
 // prerendered HTML so search engines can read it directly.
 import React from "react";
 
-const SITE = "https://www.skyupdigitalsolutions.com";
+const SITE = "https://skyupdigitalsolutions.com";
 
 const schema = {
   "@context": "https://schema.org",
