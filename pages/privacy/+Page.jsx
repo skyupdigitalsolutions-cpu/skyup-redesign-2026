@@ -2,7 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CosmicBg from "@/components/ui/CosmicBg";
 
-const SITE = "https://www.skyupdigitalsolutions.com";
+const SITE = "https://skyupdigitalsolutions.com";
 const breadcrumb = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
