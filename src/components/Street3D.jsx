@@ -1,4 +1,4 @@
-import { useRef, useState, useEffect, useLayoutEffect, useMemo, Suspense } from "react";
+import { useRef, useState, useEffect, useLayoutEffect, useMemo, Suspense, Component } from "react";
 import { Canvas, useThree, useFrame } from "@react-three/fiber";
 import { useTexture } from "@react-three/drei";
 import * as THREE from "three";
@@ -12,9 +12,9 @@ const BASE = "/images/street";
 
 /* Shops placed down the street. side: which wall. z: distance into the lane (more negative = further). */
 const SHOPS = [
-  { id: "web",    img: `${BASE}/website.avif`,     name: "Website Design & Development", short: "Website", href: "/service/web-development",        side: "right", z: -14,  next: "Custom Software Dev, just ahead →" },
-  { id: "seo",    img: `${BASE}/seo.webp`,         name: "Custom Software Development",  short: "Software", href: "/service/custom-software",       side: "left",  z: -26,  next: "Mobile App Dev, just around the corner →" },
-  { id: "ppc",    img: `${BASE}/ppc.webp`,         name: "Mobile App Development",       short: "Mobile",  href: "/service/mobile-app-development", side: "right", z: -38,  next: "AI Automation Lab, coming up →" },
+  { id: "web",    img: `${BASE}/website.avif`,     name: "Website Design & Development", short: "Website", href: "/service/web-development",        side: "right", z: -14,  next: "SEO Studio, just ahead →" },
+  { id: "seo",    img: `${BASE}/seo.avif`,         name: "SEO Studio",                   short: "SEO",     href: "/service/seo",                    side: "left",  z: -26,  next: "PPC Corner, just around the corner →" },
+  { id: "ppc",    img: `${BASE}/ppc.avif`,         name: "PPC Corner",                   short: "PPC",     href: "/service/performance-marketing",  side: "right", z: -38,  next: "AI Automation Lab, coming up →" },
   { id: "ai",     img: `${BASE}/ai.avif`,          name: "AI Automation Lab",            short: "AI",      href: "/service/ai-automation",          side: "left",  z: -50,  next: "Social Media House, last stop →" },
   { id: "social", img: `${BASE}/socialmedia.avif`, name: "Social Media House",           short: "Social",  href: "/service/social-media-marketing", side: "right", z: -62,  next: null },
 ];
@@ -23,7 +23,7 @@ const CAM_START = 12;    // camera z at entrance (further back = full entrance i
 const CAM_END = -68;     // camera z at end of lane
 const SCROLL_VH = 260;   // total scroll length for the walk (was 700 — far too long)
 const ENTRANCE_Z = 2;    // z position of the entrance image
-const ENTRANCE_ASPECT = 1672 / 941; // original entrance
+const ENTRANCE_ASPECT = 1672 / 941; // native aspect of entrance.avif
 
 /* a single shopfront plane, angled toward the street centre */
 function Shopfront({ shop, isMobile }) {
@@ -60,7 +60,7 @@ function Shopfront({ shop, isMobile }) {
 /* the entrance backdrop you push through — sized to show the FULL image, framed
    to the viewport at the opening position (contain fit, recalculated on resize) */
 function Entrance() {
-  const tex = useTexture(`${BASE}/entrance.webp`);
+  const tex = useTexture(`${BASE}/entrance.avif`);
   useMemo(() => { tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8; }, [tex]);
   const ref = useRef();
   const matRef = useRef();
@@ -211,16 +211,12 @@ function CameraRig({ scroll, isMobile }) {
   return null;
 }
 
-export default function Street3D() {
+function Street3DScene() {
   const root = useRef(null);
   const stageRef = useRef(null);
   const scroll = useRef(0);
   const [mounted, setMounted] = useState(false);
   const [active, setActive] = useState(-1);
-  const [atEnd, setAtEnd] = useState(false);
-  const [inView, setInView] = useState(false); // render the WebGL scene only while on-screen
-  const activeRef = useRef(-1);   // last value pushed to React state (avoids per-frame re-render)
-  const atEndRef = useRef(false);
   const [isMobile, setIsMobile] = useState(false);
   const [ready, setReady] = useState(false);       // true once textures have resolved + drawn
   const [loadFailed, setLoadFailed] = useState(false);
@@ -246,16 +242,6 @@ export default function Street3D() {
   }, []);
 
   // Scroll-driven walk: scrub the camera down the market as you scroll (normal both directions).
-  // Render the scene only while the section is on-screen (with a generous margin so
-  // it's fully drawn before the user sees it). Off-screen → stop the render loop.
-  useEffect(() => {
-    const el = stageRef.current || root.current;
-    if (!el || typeof IntersectionObserver === "undefined") { setInView(true); return; }
-    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { rootMargin: "600px 0px" });
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-
   useIso(() => {
     gsap.registerPlugin(ScrollTrigger);
     const ctx = gsap.context(() => {
@@ -270,26 +256,12 @@ export default function Street3D() {
         onUpdate: (self) => {
           scroll.current = self.progress;
           const camZ = CAM_START + (CAM_END - CAM_START) * self.progress;
-          const last = SHOPS[SHOPS.length - 1];
-          let nextAtEnd = false, nextActive = -1;
-          if (self.progress > 0.9 || camZ < last.z - 1.5) {
-            // Past the final shop → show the closing panel instead of blank black.
-            nextAtEnd = true; nextActive = -1;
-          } else if (camZ > 2) {
-            // Not walked in yet → keep the "scroll to walk in" hint.
-            nextActive = -1;
-          } else {
-            // Bias shop positions toward the camera so each name appears BEFORE you reach
-            // the shop, while still matching the shop you're facing.
-            const BIAS = 6;
-            let idx = 0, best = 1e9;
-            SHOPS.forEach((s, i) => { const d = Math.abs(camZ - (s.z + BIAS)); if (d < best) { best = d; idx = i; } });
-            nextActive = idx;
-          }
-          // Only touch React state when a value actually changes — this keeps the scroll
-          // loop from re-rendering the component (and the WebGL tree) on every frame.
-          if (nextAtEnd !== atEndRef.current) { atEndRef.current = nextAtEnd; setAtEnd(nextAtEnd); }
-          if (nextActive !== activeRef.current) { activeRef.current = nextActive; setActive(nextActive); }
+          let nearest = -1, best = 1e9;
+          SHOPS.forEach((s, i) => {
+            const d = Math.abs(camZ - s.z);
+            if (d < best && d < 6) { best = d; nearest = i; }
+          });
+          setActive(nearest);
         },
       });
       return () => st.kill();
@@ -308,9 +280,9 @@ export default function Street3D() {
       <div ref={stageRef} className="s3d-stage h-screen w-full overflow-hidden" style={{ background: COLORS.bg }}>
         {mounted && (
           <Canvas
-            frameloop={inView ? "always" : "never"}
+            frameloop="always"
             camera={{ position: [0, 1.5, CAM_START], fov: isMobile ? 86 : 60, near: 0.1, far: 200 }}
-            dpr={[1, 1.5]}
+            dpr={[1, 2]}
             gl={{ antialias: true, powerPreference: "high-performance" }}
             style={{ position: "absolute", inset: 0 }}
           >
@@ -349,10 +321,10 @@ export default function Street3D() {
         {SHOPS.map((shop, i) => (
           <div
             key={shop.id}
-            className="pointer-events-none absolute inset-0 transition-opacity duration-200"
+            className="pointer-events-none absolute inset-0 transition-opacity duration-500"
             style={{ opacity: active === i ? 1 : 0 }}
           >
-            <div className="absolute bottom-[16%] left-1/2 -translate-x-1/2 text-center" style={{ pointerEvents: active === i ? "auto" : "none" }}>
+            <div className="pointer-events-auto absolute bottom-[16%] left-1/2 -translate-x-1/2 text-center">
               <div className="mb-3 font-bold text-white" style={{ fontFamily: "'Geist Variable',sans-serif", fontSize: "clamp(1.4rem,2.6vw,2.2rem)", textShadow: "0 2px 24px rgba(0,0,0,0.8)" }}>
                 {shop.name}
               </div>
@@ -367,32 +339,15 @@ export default function Street3D() {
           </div>
         ))}
 
-        {/* closing panel — fills the end of the lane so it never finishes on blank black */}
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center transition-opacity duration-700" style={{ opacity: atEnd ? 1 : 0 }}>
-          <div className="px-6 text-center" style={{ pointerEvents: atEnd ? "auto" : "none" }}>
-            <div className="text-xs uppercase tracking-[0.3em]" style={{ color: COLORS.orange }}>End of the street</div>
-            <div className="mx-auto mt-4 max-w-2xl font-bold text-white" style={{ fontFamily: "'Geist Variable',sans-serif", fontSize: "clamp(1.6rem,3.4vw,2.8rem)", lineHeight: 1.2, textShadow: "0 2px 24px rgba(0,0,0,0.8)" }}>
-              Every corner of your growth, under one roof.
-            </div>
-            <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-              <a href="/service" className="inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-medium text-white transition-transform hover:translate-x-0.5" style={{ background: COLORS.blue, boxShadow: `0 10px 30px ${COLORS.blue}66` }}>Explore all services <span>→</span></a>
-              <a href="/contact" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white/85 transition-colors hover:border-white/50">Let's talk</a>
-            </div>
-          </div>
-        </div>
-
         {/* progress dots */}
         <div className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 gap-2">
-          {SHOPS.map((_, i) => {
-            const on = active === i || (atEnd && i === SHOPS.length - 1);
-            return (
-              <span key={i} className="h-1.5 rounded-full transition-all duration-300"
-                style={{ width: on ? 22 : 6, background: on ? COLORS.orange : "rgba(255,255,255,0.3)" }} />
-            );
-          })}
+          {SHOPS.map((_, i) => (
+            <span key={i} className="h-1.5 rounded-full transition-all duration-300"
+              style={{ width: active === i ? 22 : 6, background: active === i ? COLORS.orange : "rgba(255,255,255,0.3)" }} />
+          ))}
         </div>
 
-        {active < 0 && !atEnd && (
+        {active < 0 && (
           <div className="pointer-events-none absolute bottom-7 left-1/2 -translate-x-1/2 text-[10px] uppercase tracking-[0.25em] text-white/50">
             Scroll to walk in
           </div>
@@ -411,5 +366,72 @@ export default function Street3D() {
         </div>
       </div>
     </section>
+  );
+}
+
+/* ── Crash guard ───────────────────────────────────────────────────────────
+   The 3D scene loads image textures. If any texture fails to load (missing
+   file, network blip, server path mismatch), drei's useTexture THROWS, which
+   would otherwise bubble to the global ErrorBoundary and white-screen the WHOLE
+   homepage. This local boundary contains that failure to just this section, so
+   the rest of the page (hero, case studies, etc.) keeps working. On failure it
+   shows a clean, on-brand fallback with the same service links. */
+class StreetErrorBoundary extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { failed: false };
+  }
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  componentDidCatch(error) {
+    console.error("[Street3D] 3D scene failed, showing fallback:", error);
+  }
+  render() {
+    if (!this.state.failed) return this.props.children;
+    return (
+      <section
+        id="services"
+        className="relative w-full"
+        style={{ background: COLORS.bg }}
+        aria-label="Our services"
+      >
+        <div className="mx-auto max-w-5xl px-6 py-24 text-center">
+          <div className="text-xs uppercase tracking-[0.25em]" style={{ color: COLORS.orange }}>
+            Our Services
+          </div>
+          <h2 className="mt-4 text-3xl font-bold text-white sm:text-4xl">
+            Walk through the Skyup digital market
+          </h2>
+          <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {SHOPS.map((shop) => (
+              <a
+                key={shop.id}
+                href={shop.href}
+                className="rounded-xl border border-white/10 bg-white/[0.03] px-6 py-5 text-left transition-colors hover:border-white/30 hover:bg-white/[0.06]"
+              >
+                <div className="text-base font-semibold text-white">{shop.name}</div>
+                <div className="mt-1 text-sm text-white/55">Explore {shop.short} →</div>
+              </a>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            {["Graphic Design", "CRM", "Branding"].map((s) => (
+              <a key={s} href="/service" className="rounded-full border border-white/15 px-5 py-2.5 text-sm text-white/80 transition-colors hover:border-white/40 hover:text-white">
+                {s}
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+}
+
+export default function Street3D() {
+  return (
+    <StreetErrorBoundary>
+      <Street3DScene />
+    </StreetErrorBoundary>
   );
 }
