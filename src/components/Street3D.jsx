@@ -13,8 +13,8 @@ const BASE = "/images/street";
 /* Shops placed down the street. side: which wall. z: distance into the lane (more negative = further). */
 const SHOPS = [
   { id: "web",    img: `${BASE}/website.avif`,     name: "Website Design & Development", short: "Website", href: "/service/web-development",        side: "right", z: -14,  next: "Custom Software Dev, just ahead →" },
-  { id: "seo",    img: `${BASE}/seo.avif`,         name: "Custom Software Development",  short: "Software", href: "/service/custom-software",       side: "left",  z: -26,  next: "Mobile App Dev, just around the corner →" },
-  { id: "ppc",    img: `${BASE}/ppc.avif`,         name: "Mobile App Development",       short: "Mobile",  href: "/service/mobile-app-development", side: "right", z: -38,  next: "AI Automation Lab, coming up →" },
+  { id: "seo",    img: `${BASE}/seo.webp`,         name: "Custom Software Development",  short: "Software", href: "/service/custom-software",       side: "left",  z: -26,  next: "Mobile App Dev, just around the corner →" },
+  { id: "ppc",    img: `${BASE}/ppc.webp`,         name: "Mobile App Development",       short: "Mobile",  href: "/service/mobile-app-development", side: "right", z: -38,  next: "AI Automation Lab, coming up →" },
   { id: "ai",     img: `${BASE}/ai.avif`,          name: "AI Automation Lab",            short: "AI",      href: "/service/ai-automation",          side: "left",  z: -50,  next: "Social Media House, last stop →" },
   { id: "social", img: `${BASE}/socialmedia.avif`, name: "Social Media House",           short: "Social",  href: "/service/social-media-marketing", side: "right", z: -62,  next: null },
 ];
@@ -60,7 +60,7 @@ function Shopfront({ shop, isMobile }) {
 /* the entrance backdrop you push through — sized to show the FULL image, framed
    to the viewport at the opening position (contain fit, recalculated on resize) */
 function Entrance() {
-  const tex = useTexture(`${BASE}/entrance.avif`);
+  const tex = useTexture(`${BASE}/entrance.webp`);
   useMemo(() => { tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8; }, [tex]);
   const ref = useRef();
   const matRef = useRef();
