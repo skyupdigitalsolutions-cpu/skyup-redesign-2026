@@ -18,14 +18,14 @@ const SHOPS = [
   },
   {
     id: "seo",
-    img: `${BASE}/seo.webp`,
+    img: `${BASE}/seo.avif`,
     name: "SEO Studio",
     href: "/service/seo",
     next: "PPC Corner, just around the corner →",
   },
   {
     id: "ppc",
-    img: `${BASE}/ppc.webp`,
+    img: `${BASE}/ppc.avif`,
     name: "PPC Corner",
     href: "/service/performance-marketing",
     next: "AI Automation Lab, coming up →",
@@ -140,7 +140,7 @@ export default function StreetWalk() {
         {/* ENTRANCE */}
         <div className="sw-entrance absolute inset-0">
           <div className="sw-entrance-img h-full w-full" style={{ willChange: "transform" }}>
-            <img src={`${BASE}/entrance.webp`} alt="" className="h-full w-full object-cover" />
+            <img src={`${BASE}/entrance.avif`} alt="" className="h-full w-full object-cover" />
           </div>
           <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(4,5,12,0.25), rgba(4,5,12,0.55))" }} />
           <div className="sw-entrance-sign absolute left-1/2 top-[20%] -translate-x-1/2 text-center px-6">
