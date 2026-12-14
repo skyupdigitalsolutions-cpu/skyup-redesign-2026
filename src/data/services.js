@@ -34,6 +34,7 @@ export const SERVICES = [
       "Legacy system modernisation",
     ],
     heroHeadline: "Custom Software Development Company in Bangalore",
+    heroTagline: "Custom software that fits your business — not the other way around.",
     heroSubline: "SkyUp Digital Solutions is a custom software development company in Bangalore, helping businesses simplify operations, automate workflows, and improve productivity with secure and scalable software solutions.",
     painPoints: {
       title: "Tailored Software Solutions for Your Business",
@@ -116,10 +117,11 @@ export const SERVICES = [
       "Backend API development",
       "App maintenance & updates",
     ],
-    heroHeadline: "Mobile apps that work beautifully and grow your business.",
-    heroSubline: "We build high-performance iOS and Android apps for Bangalore businesses — from customer-facing apps to internal tools — designed to engage users and deliver real results.",
+    heroHeadline: "Mobile App Development Company in Bangalore",
+    heroTagline: "Mobile apps that work beautifully and grow your business.",
+    heroSubline: "SkyUp Digital Solutions helps businesses turn their ideas into powerful mobile applications. As a mobile app development company in Bangalore, we build secure, scalable, and easy-to-use apps that improve customer engagement and drive business growth.",
     painPoints: {
-      title: "Is the lack of a mobile app costing you customers?",
+      title: "Custom Mobile Apps Built for Your Business",
       intro: "Your customers are on mobile. If your business isn't, you're leaving revenue on the table every day.",
       points: [
         { title: "Losing customers to mobile-first competitors", desc: "Competitors with apps are capturing customers who prefer mobile-first experiences." },
