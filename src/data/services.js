@@ -33,10 +33,10 @@ export const SERVICES = [
       "Database design & architecture",
       "Legacy system modernisation",
     ],
-    heroHeadline: "Custom software that fits your business — not the other way around.",
-    heroSubline: "We build bespoke software solutions for Bangalore businesses — from CRMs and ERPs to full-scale platforms — designed around your exact workflows and goals.",
+    heroHeadline: "Custom Software Development Company in Bangalore",
+    heroSubline: "SkyUp Digital Solutions is a custom software development company in Bangalore, helping businesses simplify operations, automate workflows, and improve productivity with secure and scalable software solutions.",
     painPoints: {
-      title: "Is off-the-shelf software slowing your business down?",
+      title: "Tailored Software Solutions for Your Business",
       intro: "Generic tools force you to adapt your business to their limitations. Custom software adapts to you — built around how you actually work.",
       points: [
         { title: "Paying for features you never use", desc: "Generic platforms charge for modules your business will never touch." },
