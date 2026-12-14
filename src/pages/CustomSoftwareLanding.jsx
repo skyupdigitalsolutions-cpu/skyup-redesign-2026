@@ -521,6 +521,7 @@ export default function CustomSoftwareLanding() {
               <span style={{ fontWeight: 500, color: "#4a4a66" }}>Serving Businesses Across India</span>
             </div>
             <h1 style={{ margin: 0, maxWidth: 920, fontSize: "clamp(34px, 7.2vw, 76px)", fontWeight: 700, lineHeight: 1.06, color: "#141420", letterSpacing: "-0.035em", textWrap: "balance" }}>Custom Software Built Around Your Business</h1>
+            <p style={{ margin: 0, maxWidth: 760, fontSize: "clamp(17px, 2vw, 22px)", fontWeight: 600, color: "#141420", lineHeight: 1.35, textWrap: "balance" }}>Custom software that fits your business — not the other way around.</p>
             <p style={{ margin: 0, maxWidth: 700, fontSize: "clamp(15.5px, 1.6vw, 18px)", fontWeight: 500, color: "#3b3b57", lineHeight: 1.62, textWrap: "pretty" }}>We design and develop customized software, CRM, automation and business applications around your workflows — helping you streamline operations, improve visibility and scale.</p>
             <div data-r="hero-cta" style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap", justifyContent: "center", marginTop: 4 }}>
               <a href="#form" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", whiteSpace: "nowrap", fontWeight: 600, fontSize: 15, color: "#fff", background: "#141420", borderRadius: 10, padding: "16px 34px", boxShadow: "0 14px 34px rgba(20,20,32,0.28)" }}>Discuss Your Software Requirement</a>
