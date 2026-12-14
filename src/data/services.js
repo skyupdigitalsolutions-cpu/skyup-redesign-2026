@@ -38,7 +38,7 @@ export const SERVICES = [
     heroSubline: "SkyUp Digital Solutions is a custom software development company in Bangalore, helping businesses simplify operations, automate workflows, and improve productivity with secure and scalable software solutions.",
     painPoints: {
       title: "Tailored Software Solutions for Your Business",
-      intro: "Generic tools force you to adapt your business to their limitations. Custom software adapts to you — built around how you actually work.",
+      intro: "We specialize in custom CRM development, ERP software development, SaaS development, web applications, business management software, and API integration. Our experienced developers build software tailored to your business requirements, helping you reduce manual tasks and improve operational efficiency.\n\nFrom software consulting and development to testing, deployment, and ongoing support, we deliver user-friendly solutions that grow with your business. Transform your business with reliable technology designed for long-term success.",
       points: [
         { title: "Paying for features you never use", desc: "Generic platforms charge for modules your business will never touch." },
         { title: "Workflows that don't fit your process", desc: "You're changing how you work to match the software instead of the other way around." },
@@ -122,7 +122,7 @@ export const SERVICES = [
     heroSubline: "SkyUp Digital Solutions helps businesses turn their ideas into powerful mobile applications. As a mobile app development company in Bangalore, we build secure, scalable, and easy-to-use apps that improve customer engagement and drive business growth.",
     painPoints: {
       title: "Custom Mobile Apps Built for Your Business",
-      intro: "Your customers are on mobile. If your business isn't, you're leaving revenue on the table every day.",
+      intro: "Whether you need an Android app, iOS app, e-commerce application, or cross-platform mobile app, we develop solutions tailored to your business needs. From intuitive UI/UX design and app development to testing, deployment, and ongoing support, our team handles every stage. We focus on delivering reliable mobile applications that simplify operations, enhance user experience, and support business growth.",
       points: [
         { title: "Losing customers to mobile-first competitors", desc: "Competitors with apps are capturing customers who prefer mobile-first experiences." },
         { title: "Website not converting on mobile", desc: "A responsive website isn't enough — app users convert at significantly higher rates." },
