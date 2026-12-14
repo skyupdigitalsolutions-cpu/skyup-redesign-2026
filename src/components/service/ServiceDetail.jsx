@@ -88,6 +88,7 @@ export default function ServiceDetail() {
     accent,
     tagline,
     heroHeadline,
+    heroTagline,
     heroSubline,
     painPoints,
     offerings,
@@ -176,6 +177,7 @@ export default function ServiceDetail() {
           { label: name },
         ]}
         title={heroHeadline || name}
+        tagline={heroTagline}
         subtitle={heroSubline || tagline}
         primaryCta={{ label: "Request a Free Strategy Call", href: CONTACT }}
         accentColor={accent || "#22D3EE"}
