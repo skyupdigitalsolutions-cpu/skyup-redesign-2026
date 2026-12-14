@@ -67,6 +67,7 @@ function StatCard({ value, label, sub }) {
 export default function DemoHero({
   breadcrumb = [],
   title,
+  tagline,
   subtitle,
   primaryCta,
   secondaryCta,
@@ -111,6 +112,13 @@ export default function DemoHero({
           <h1 className="mt-5 max-w-5xl text-[34px] font-extrabold leading-[1.08] tracking-tight text-white sm:text-[44px] lg:text-[54px]">
             {title}
           </h1>
+
+          {/* Tagline — sits directly below the H1 */}
+          {tagline && (
+            <p className="mt-4 max-w-3xl text-[18px] font-semibold leading-snug text-white sm:text-[20px]">
+              {tagline}
+            </p>
+          )}
 
           {/* Sub-headline */}
           <p className="mt-5 max-w-3xl text-[16px] leading-relaxed text-white/80 sm:text-[18px]">
