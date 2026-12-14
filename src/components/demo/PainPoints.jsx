@@ -88,7 +88,14 @@ export default function PainPoints({
           >
             {title}
           </h2>
-          <p className="mt-4 text-[16px] leading-relaxed text-[#9BA4BD]">{subtitle}</p>
+          {String(subtitle || "")
+            .split(/\n\n+/)
+            .filter(Boolean)
+            .map((para, i) => (
+              <p key={i} className="mt-4 text-[16px] leading-relaxed text-[#9BA4BD]">
+                {para}
+              </p>
+            ))}
         </div>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
