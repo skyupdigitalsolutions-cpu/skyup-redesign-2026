@@ -500,7 +500,7 @@ export const BLOGS = [
     ],
     "id": 1785305422861,
     "category": "Digital Marketing",
-     title: "WhatsApp Automation for Lead Follow-Up | SkyUp Digital Solutions ",
+     title: "WhatsApp Automation for Lead Follow-Up ",
     "headline": "Mastering WhatsApp Automation for Effective Lead Follow-Up",
     "description": "Learn how WhatsApp automation for lead follow-up helps businesses reduce missed enquiries, nurture leads, save time and improve sales conversions.",
     "date": "Jul 29, 2026",
