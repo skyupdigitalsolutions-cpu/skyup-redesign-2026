@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "start": "vite",
-    "build": "vike build",
+    "build": "node scripts/generate-sitemap.mjs && vike build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
