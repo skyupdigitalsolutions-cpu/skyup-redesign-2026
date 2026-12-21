@@ -49,7 +49,6 @@ export default function BlogList() {
 
   const totalPages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
-  const paged = visible.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
   const pageItems = getPageItems(safePage, totalPages);
 
   const selectCategory = (cat) => {
@@ -119,21 +118,28 @@ export default function BlogList() {
           <p className="text-white/60">No blogs in this category yet.</p>
         ) : (
           <>
-            {/* Stacked full-width cards, one per row, alternating orange / blue */}
+            {/* Stacked full-width cards, one per row, alternating orange / blue.
+                EVERY article anchor is rendered into the HTML so search engines can
+                crawl to older blogs directly — pagination only shows/hides cards via
+                CSS, it never removes the links from the page. */}
             <div className="flex flex-col gap-7">
-              {paged.map((blog, idx) => {
+              {visible.map((blog, idx) => {
                 const key = blog.id ?? blog.slug;
                 const src = cover(blog);
                 const showImg = src && !failed.has(key);
-                // Global index keeps the orange/blue rhythm stable across pages.
-                const globalIdx = (safePage - 1) * PAGE_SIZE + idx;
-                const theme = THEMES[globalIdx % 2];
+                const theme = THEMES[idx % 2];
+                // Which cards belong to the page currently selected in the UI.
+                const onPage =
+                  idx >= (safePage - 1) * PAGE_SIZE && idx < safePage * PAGE_SIZE;
 
                 return (
                   <a
                     key={key}
-                    href={`/blog/${blog.slug}`}
+                    href={`/blog/${blog.slug}/`}
                     className={`bcard bcard-${theme} group`}
+                    style={onPage ? undefined : { display: "none" }}
+                    aria-hidden={onPage ? undefined : "true"}
+                    tabIndex={onPage ? undefined : -1}
                   >
                     <div className="bcard-grid">
                       {/* Text */}
