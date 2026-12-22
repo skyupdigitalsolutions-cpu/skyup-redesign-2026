@@ -84,7 +84,7 @@ const CLIENT_LOGOS = [
   { name: "Abhi Cabs", src: `${IMG}/Abhicabs Logo.png`, h: 46 },
   { name: "ISTWA", src: `${IMG}/logo-istwa.png`, h: 60 },
   { name: "Brightech Group – BOSS-MART.com", src: `${IMG}/logo-brightech.png`, h: 96 },
-  { name: "Good Water for Good Life", src: `${IMG}/logo-goodwater.png`, h: 48 },
+  { name: "Good Water for Good Life", src: `${IMG}/logo-goodwater.png`, h: 84 },
   { name: "Helppora", src: `${IMG}/logo-helppora.png`, h: 72 },
 ];
 const SERVICES = [
