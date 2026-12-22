@@ -82,6 +82,10 @@ const CLIENT_LOGOS = [
   { name: "Natraj Home Furnishing", src: `${IMG}/Natraj Home Furnishing Logo.png`, h: 44 },
   { name: "Ashwika Enterprises", src: `${IMG}/Ashwika Enterprises Logo.png`, h: 46 },
   { name: "Abhi Cabs", src: `${IMG}/Abhicabs Logo.png`, h: 46 },
+  { name: "ISTWA", src: `${IMG}/logo-istwa.png`, h: 60 },
+  { name: "Brightech Group – BOSS-MART.com", src: `${IMG}/logo-brightech.png`, h: 96 },
+  { name: "Good Water for Good Life", src: `${IMG}/logo-goodwater.png`, h: 48 },
+  { name: "Helppora", src: `${IMG}/logo-helppora.png`, h: 72 },
 ];
 const SERVICES = [
   { title: "Custom Business Software", body: "Software designed around your processes, users and operational requirements.", icon: "software" },
@@ -546,7 +550,7 @@ export default function CustomSoftwareLanding() {
             <div style={{ textAlign: "center", fontSize: 11.5, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#6b6b8a", marginBottom: 20 }}>Trusted by growing businesses across India</div>
             <div style={{ display: "flex", width: "max-content", animation: "skyup-marquee 34s linear infinite" }}>
               {[...CLIENT_LOGOS, ...CLIENT_LOGOS].map((l, i) => (
-                <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "center", height: 64, padding: "0 26px", flexShrink: 0 }}>
+                <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "center", height: 100, padding: "0 26px", flexShrink: 0 }}>
                   <img src={l.src} alt={l.name} loading="lazy" style={{ height: l.h, width: "auto", maxWidth: 190, objectFit: "contain", display: "block", opacity: 0.9 }} />
                 </div>
               ))}
