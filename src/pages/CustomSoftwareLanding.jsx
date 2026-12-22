@@ -82,10 +82,10 @@ const CLIENT_LOGOS = [
   { name: "Natraj Home Furnishing", src: `${IMG}/Natraj Home Furnishing Logo.png`, h: 44 },
   { name: "Ashwika Enterprises", src: `${IMG}/Ashwika Enterprises Logo.png`, h: 46 },
   { name: "Abhi Cabs", src: `${IMG}/Abhicabs Logo.png`, h: 46 },
-  { name: "ISTWA", src: `${IMG}/logo-istwa.png`, h: 56 },
-  { name: "Brightech Group – BOSS-MART.com", src: `${IMG}/logo-brightech.png`, h: 64 },
-  { name: "Good Water for Good Life", src: `${IMG}/logo-goodwater.png`, h: 60 },
-  { name: "Helppora", src: `${IMG}/logo-helppora.png`, h: 52 },
+  { name: "ISTWA", src: `${IMG}/logo-istwa.png`, h: 54 },
+  { name: "Brightech Group – BOSS-MART.com", src: `${IMG}/logo-brightech.png`, h: 56 },
+  { name: "Good Water for Good Life", src: `${IMG}/logo-goodwater.png`, h: 56 },
+  { name: "Helppora", src: `${IMG}/logo-helppora.png`, h: 46 },
 ];
 const SERVICES = [
   { title: "Custom Business Software", body: "Software designed around your processes, users and operational requirements.", icon: "software" },
