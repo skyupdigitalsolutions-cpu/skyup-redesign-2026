@@ -33,6 +33,7 @@ const PROJECTS = [
   { client: "Ashwika Enterprises", system: "AI Voice Agent", location: "Bengaluru", region: "Karnataka", pin: "Bengaluru", lon: 77.5946, lat: 12.9716, summary: "AI voice agent that handles customer calls and enquiries." },
   { client: "Logistics Business", system: "AI Summary Software", location: "Bengaluru", region: "Karnataka", pin: "Bengaluru", lon: 77.5946, lat: 12.9716, summary: "AI software that summarises logistics data and documents." },
   { client: "Abhi Cabs", system: "Transport ERP", location: "Karnataka", region: "India", pin: "Karnataka", lon: 75.7139, lat: 15.3173, summary: "ERP for managing transport operations, fleet and bookings." },
+  { client: "Brightech Group", system: "ERP System", location: "Bengaluru", region: "Karnataka", pin: "Bengaluru", lon: 77.5946, lat: 12.9716, summary: "Custom ERP system to manage day-to-day business operations in one place." },
 ];
 
 const initials = (name) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
