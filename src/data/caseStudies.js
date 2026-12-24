@@ -211,6 +211,31 @@ const RAW_CASE_STUDIES = [
     deliverables: ["Responsive marketing website", "Portfolio showcase", "Services & process pages", "Enquiry capture"],
   },
 
+  // ── Software Development — Brightech Group ───────────────────────────
+  {
+    id: 100,
+    slug: "brightech-jms-invoicing",
+    category: "Software Development",
+    client: "Brightech Group",
+    title: "Job management with GST invoicing in one system",
+    summary:
+      "Brightech Group's JMS brings daily priorities, job status, engineer workload and product invoicing into one system.",
+    image: "/images/case-studies/brightech-jms-cover.avif",
+    gallery: [{ src: "/images/case-studies/brightech-jms-dashboard.avif", alt: "Brightech JMS dashboard" }, { src: "/images/case-studies/brightech-jms-invoicing.avif", alt: "Brightech product invoices screen" }],
+    industry: "Business Software",
+    role: "Product design + build",
+    services: ["Job Management", "Invoice Software", "GST Billing", "Dashboard Design"],
+    overview:
+      "The dashboard shows what needs attention today, and the invoicing screen lists each product order with its trigger event, tax regime, taxable value and status.",
+    approach: [
+      "Put urgent tasks, open jobs by status and engineer workload on one dashboard.",
+      "Tied invoicing to a trigger event, so orders are billed on dispatch.",
+      "Showed ready, waiting and blocked counts above the order list.",
+      "Added search by order number or customer name.",
+    ],
+    deliverables: ["Operations dashboard", "Product invoice queue", "GST and cash bill handling", "Order status tracking", "Order search"],
+  },
+
 ];
 
 // Safety net: the same project can never show twice, even if it is pasted again
