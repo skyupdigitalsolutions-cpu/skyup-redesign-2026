@@ -1,6 +1,6 @@
 // pages/service/@slug/+config.js
-// Clear the inherited title from pages/service/+config.js so that
-// +Head.jsx can set the per-service title from SERVICE_META.
+// Prevent the parent /service/+config.js title from being inherited.
+// +Head.jsx reads SERVICE_META[slug] and renders the correct <title>.
 export default {
   title: null,
   metaDescription: null,
