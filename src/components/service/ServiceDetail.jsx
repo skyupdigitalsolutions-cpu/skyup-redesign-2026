@@ -377,11 +377,11 @@ export default function ServiceDetail() {
       <Footer
         ctaProps={{
           title: cta?.title || "Ready to grow?",
-          substitle: "Stop guessing. Start growing with data.",
+          substitle: cta?.ctaLabel ? "" : "Stop guessing. Start growing with data.",
           description:
             cta?.subtitle ||
             "Schedule a free 30-min strategy call. No pitch deck. No lock-in. Just a real conversation about what will move the needle for your business.",
-          primaryLabel: "Request a Free Strategy Call",
+          primaryLabel: cta?.ctaLabel || "Request a Free Strategy Call",
         }}
       />
     </div>
