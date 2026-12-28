@@ -73,10 +73,12 @@ export default function Head() {
         }}
       />
 
-      {/* Title — dynamic routes (service/blog/work) override the parent +config title */}
-      {pageTitle && (dynamicOverride || !config?.title) && (
-        <title>{pageTitle}</title>
-      )}
+      {/* Title — always render when we have a pageTitle.
+          For dynamic routes (service/blog/work), SERVICE_META / blog / work
+          data overrides the parent +config title. For static pages, config.title
+          is used. vike-react may also render its own <title> from config.title;
+          when both exist the last one wins in the browser. */}
+      {pageTitle && <title>{pageTitle}</title>}
 
       {description && <meta name="description" content={description} />}
       {config?.keywords && <meta name="keywords" content={config.keywords} />}
