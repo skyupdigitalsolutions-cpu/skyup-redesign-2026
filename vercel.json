@@ -3,12 +3,5 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist/client",
   "cleanUrls": true,
-  "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/:path((?!api/).+)/",
-      "destination": "/:path",
-      "permanent": true
-    }
-  ]
+  "trailingSlash": false
 }
