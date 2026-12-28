@@ -38,7 +38,7 @@ export const SERVICES = [
     heroSubline: "SkyUp Digital Solutions is a custom software development company in Bangalore, helping businesses simplify operations, automate workflows, and improve productivity with secure and scalable software solutions.",
     painPoints: {
       title: "Tailored Software Solutions for Your Business",
-      intro: "We specialize in custom CRM development, ERP software development, SaaS development, web applications, business management software, and API integration. Our experienced developers build software tailored to your business requirements, helping you reduce manual tasks and improve operational efficiency.\n\nFrom software consulting and development to testing, deployment, and ongoing support, we deliver user-friendly solutions that grow with your business. Transform your business with reliable technology designed for long-term success.",
+      intro: "Every business has its own way of managing customers, approvals, stock, services and reporting. When ready-made applications cannot support an important workflow, custom software can bring the right information and tasks together.\n\nSkyUp Digital Solutions in Bangalore helps businesses to plan and develop software shaped around their operational needs, from customer relationship management systems to business applications and integrations.\n\nWe begin by understanding how your team works, which problems matter most and what success should look like. The goal is not to add technology for its own sake, but to build a useful system that people can adopt and maintain.",
       points: [
         { title: "Paying for features you never use", desc: "Generic platforms charge for modules your business will never touch." },
         { title: "Workflows that don't fit your process", desc: "You're changing how you work to match the software instead of the other way around." },
@@ -66,6 +66,33 @@ export const SERVICES = [
       { title: "Design & Architecture", desc: "Our team designs the system architecture, database structure, and UI/UX — reviewed and approved by you before build starts." },
       { title: "Build, Test & Deploy", desc: "Agile development with regular demos, thorough QA testing, and a smooth deployment with full documentation and team training." },
     ],
+    customBenefits: {
+      title: "Benefits of Custom Software Development for Your Business",
+      intro: "The benefits depend on the existing process, quality of implementation and how consistently the new system is used. These are potential improvements to evaluate during planning, not guaranteed project results.",
+      points: [
+        { title: "Improve Daily Efficiency and Reduce Manual Work", desc: "A well-designed application can remove unnecessary steps, reduce repeated data entry and make tasks easier to track. For example, an approved order could update a shared workflow instead of being copied between multiple spreadsheets. This may save time and help prevent avoidable errors." },
+        { title: "Manage Customers and Business Operations More Clearly", desc: "A custom CRM can organise enquiries, follow-ups and customer records. Connected operational modules can give purchasing, stock, service and management teams a more consistent view of relevant work. Staff should see only the information appropriate to their roles." },
+        { title: "Protect Data With Appropriate Controls", desc: "Custom software can be designed with role-based access, approval rules, audit records and backup arrangements. Security is not automatic simply because software is custom-built: it also requires sound architecture, testing, maintenance and responsible user practices." },
+        { title: "Integrate Existing Systems", desc: "Where suitable interfaces are available, custom software can connect tools already used by the business. This may reduce duplicate work and improve data consistency. Compatibility, vendor permissions and data quality must be evaluated before a promised integration is included in the project scope." },
+        { title: "Control Long-Term Costs and Support Future Growth", desc: "A tailored solution may reduce spending on unused features or disconnected subscriptions, but development, hosting, maintenance, upgrades and support also have costs. We recommend comparing total ownership cost with ready-made alternatives. A modular design can make future changes easier, within the limits of the chosen architecture and budget." },
+      ],
+    },
+    rightChoice: {
+      title: "When Is Custom Software the Right Choice?",
+      body: "Custom development may be suitable when your core workflow cannot reasonably fit existing products, different departments need reliable shared records, or an important integration is unavailable.\n\nOff-the-shelf software may be better when your needs are standard, the budget is limited or you need to begin immediately. The right decision considers initial cost, rollout time, security, ownership and ongoing maintenance.",
+    },
+    useCases: {
+      title: "Practical Examples of How Businesses Could Use Custom Software",
+      intro: "The following examples illustrate possible solutions; they are not presented as completed SkyUp Digital Solutions client projects.",
+      points: [
+        { title: "Distribution and Inventory Business", desc: "A distributor could use one connected application for purchase orders, goods received, stock movements, sales invoices and pending approvals. Managers could review exceptions without collecting separate spreadsheets from every department." },
+        { title: "Service Business With Frequent Enquiries", desc: "A service provider could use a CRM to capture enquiries from its website, assign follow-up responsibility, record communication and track quotation status. A follow-up reminder may help the team respond consistently rather than rely on individual memory." },
+      ],
+    },
+    evaluation: {
+      title: "How to Evaluate a Custom Software Project",
+      body: "Set practical measures before development begins. Depending on the project, these may include time spent on repeated data entry, order-processing time, unresolved enquiries, data errors, user adoption, availability and support response.\n\nCompare performance against an agreed baseline rather than assuming every new feature will create savings.",
+    },
     statsTitle: "Real results from our custom software",
     stats: [],
     whyChooseUs: {
@@ -89,13 +116,13 @@ export const SERVICES = [
       { q: "Do you offer maintenance after launch?", a: "Yes — we include 30 days of free support after launch, with ongoing maintenance and enhancement plans available." },
     ],
     cta: {
-      title: "Get a free consultation for your custom software project",
-      subtitle: "Tell us what you need. We'll map a solution, give you a clear quote, and get started — no obligation.",
+      title: "Request a Custom Software Consultation",
+      subtitle: "Tell us how your team works, which problems matter most and what success should look like. We can discuss an appropriate approach, key requirements and the next steps for your project.",
     },
     related: [
+      { slug: "web-development", desc: "Build a professional website that works alongside your custom software." },
       { slug: "mobile-app-development", desc: "Extend your software to iOS and Android with a mobile app." },
       { slug: "ai-automation", desc: "Add intelligence and automation to your custom software." },
-      { slug: "ui-ux-design", desc: "Make your software intuitive and beautiful to use." },
     ],
   },
 
@@ -1981,9 +2008,9 @@ export const SERVICE_META = {
       "Video editing in Bangalore — Reels, YouTube, ads, corporate videos, and motion graphics. Send us your footage and we make it perform. Editing only.",
   },
   "custom-software-development": {
-    title: "Custom Software Development Company in Bangalore | Skyup",
+    title: "Custom Software Development Company in Bangalore | SkyUp",
     description:
-      "Custom software development in Bangalore — CRM, ERP, web apps, and business management software built exactly for your workflows. You own the code.",
+      "SkyUp Digital Solutions in Bangalore offers custom software development, CRM, ERP, API integration and workflow automation tailored to your business needs.",
   },
   "mobile-app-development": {
     title: "Mobile App Development Company in Bangalore | Skyup",
