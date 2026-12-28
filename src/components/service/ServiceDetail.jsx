@@ -27,6 +27,14 @@ import {
   BarChart3,
   Layers,
   Settings,
+  Briefcase,
+  Globe,
+  Gauge,
+  Building2,
+  TrendingUp,
+  Calculator,
+  Megaphone,
+  Users2,
 } from "lucide-react";
 
 import Header from "@/components/Header";
@@ -57,6 +65,9 @@ const OFFER_ICONS = [
   Layers,
   Settings,
 ];
+
+// Icons for new generic card sections (examples, measurement, solutions)
+const SECTION_ICONS = [Briefcase, Globe, Building2, ShoppingCart, Users2, Gauge, TrendingUp, Calculator, Megaphone];
 
 const CONTACT = "/contact";
 
@@ -109,6 +120,15 @@ export default function ServiceDetail() {
     rightChoice,
     useCases,
     evaluation,
+    heroSublineLink,
+    seoExamples,
+    seoMeasurement,
+    perfMeasurement,
+    perfExamples,
+    webSolutions,
+    webMeasurement,
+    smmExamples,
+    smmMeasurement,
   } = service;
 
   // ── Map service data → demo-component props ───────────────────────────────
@@ -183,6 +203,7 @@ export default function ServiceDetail() {
         title={heroHeadline || name}
         tagline={heroTagline}
         subtitle={heroSubline || tagline}
+        subtitleLink={heroSublineLink}
         primaryCta={{ label: "Request a Free Strategy Call", href: CONTACT }}
         accentColor={accent || "#22D3EE"}
       />
@@ -301,6 +322,104 @@ export default function ServiceDetail() {
           </div>
         </section>
       )}
+
+      {/* Generic card sections — examples, measurement, solutions
+          Each renders only when its data field exists on the service. */}
+      {[seoExamples, perfExamples, smmExamples, webSolutions].filter(Boolean).map((section, si) => (
+        <section key={`cards-${si}`} className="relative py-20 px-6">
+          <div className="mx-auto max-w-6xl">
+            <h2 className="text-3xl font-bold text-center mb-4 md:text-4xl">
+              {section.title}
+            </h2>
+            {section.intro && (
+              <p className="mx-auto max-w-3xl text-center text-lg text-muted-foreground mb-12">
+                {section.intro}
+              </p>
+            )}
+            <div className={`grid gap-6 ${section.points.length === 2 ? "md:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3"}`}>
+              {section.points.map((item, i) => {
+                const Icon = SECTION_ICONS[i % SECTION_ICONS.length];
+                return (
+                  <div
+                    key={i}
+                    className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+                  >
+                    <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
+                      <Icon size={20} className="text-blue-400" />
+                    </div>
+                    <h3 className="mb-3 text-lg font-semibold">{item.title}</h3>
+                    <p className="text-sm leading-relaxed text-muted-foreground">
+                      {item.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      ))}
+
+      {/* Generic text sections — measurement / evaluation blocks */}
+      {[seoMeasurement, perfMeasurement, webMeasurement, smmMeasurement].filter(Boolean).map((section, si) => {
+        // Some have points (like perfMeasurement), others have body text
+        if (section.points) {
+          return (
+            <section key={`meas-${si}`} className="relative py-20 px-6">
+              <div className="mx-auto max-w-6xl">
+                <h2 className="text-3xl font-bold text-center mb-4 md:text-4xl">
+                  {section.title}
+                </h2>
+                {section.intro && (
+                  <p className="mx-auto max-w-3xl text-center text-lg text-muted-foreground mb-12">
+                    {section.intro}
+                  </p>
+                )}
+                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                  {section.points.map((item, i) => {
+                    const Icon = SECTION_ICONS[(i + 3) % SECTION_ICONS.length];
+                    return (
+                      <div
+                        key={i}
+                        className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+                      >
+                        <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
+                          <Icon size={20} className="text-emerald-400" />
+                        </div>
+                        <h3 className="mb-3 text-lg font-semibold">{item.title}</h3>
+                        <p className="text-sm leading-relaxed text-muted-foreground">
+                          {item.desc}
+                        </p>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            </section>
+          );
+        }
+        return (
+          <section key={`meas-${si}`} className="relative py-16 px-6">
+            <div className="mx-auto max-w-4xl">
+              <div className="mb-6 flex justify-center">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10">
+                  <Gauge size={24} className="text-cyan-400" />
+                </div>
+              </div>
+              <h2 className="text-3xl font-bold text-center mb-6 md:text-4xl">
+                {section.title}
+              </h2>
+              {section.body.split("\n\n").map((para, i) => (
+                <p
+                  key={i}
+                  className="mb-4 text-lg leading-relaxed text-muted-foreground text-center"
+                >
+                  {para}
+                </p>
+              ))}
+            </div>
+          </section>
+        );
+      })}
 
       {/* 04 — Process */}
       {steps.length > 0 && (
