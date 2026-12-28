@@ -105,6 +105,10 @@ export default function ServiceDetail() {
     faqTitle,
     cta,
     related,
+    customBenefits,
+    rightChoice,
+    useCases,
+    evaluation,
   } = service;
 
   // ── Map service data → demo-component props ───────────────────────────────
@@ -200,6 +204,102 @@ export default function ServiceDetail() {
           subtitle={offerings?.subtitle || ""}
           services={offeringServices}
         />
+      )}
+
+      {/* 03b — Custom Benefits (only renders when customBenefits exists) */}
+      {customBenefits?.points?.length > 0 && (
+        <section className="relative py-20 px-6">
+          <div className="mx-auto max-w-6xl">
+            <h2 className="text-3xl font-bold text-center mb-4 md:text-4xl">
+              {customBenefits.title}
+            </h2>
+            {customBenefits.intro && (
+              <p className="mx-auto max-w-3xl text-center text-lg text-muted-foreground mb-12">
+                {customBenefits.intro}
+              </p>
+            )}
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {customBenefits.points.map((b, i) => (
+                <div
+                  key={i}
+                  className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+                >
+                  <h3 className="mb-3 text-lg font-semibold">{b.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {b.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 03c — Right Choice (only renders when rightChoice exists) */}
+      {rightChoice && (
+        <section className="relative py-16 px-6">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="text-3xl font-bold text-center mb-6 md:text-4xl">
+              {rightChoice.title}
+            </h2>
+            {rightChoice.body.split("\n\n").map((para, i) => (
+              <p
+                key={i}
+                className="mb-4 text-lg leading-relaxed text-muted-foreground text-center"
+              >
+                {para}
+              </p>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 03d — Use Cases (only renders when useCases exists) */}
+      {useCases?.points?.length > 0 && (
+        <section className="relative py-20 px-6">
+          <div className="mx-auto max-w-6xl">
+            <h2 className="text-3xl font-bold text-center mb-4 md:text-4xl">
+              {useCases.title}
+            </h2>
+            {useCases.intro && (
+              <p className="mx-auto max-w-3xl text-center text-lg text-muted-foreground mb-12">
+                {useCases.intro}
+              </p>
+            )}
+            <div className="grid gap-6 md:grid-cols-2">
+              {useCases.points.map((uc, i) => (
+                <div
+                  key={i}
+                  className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+                >
+                  <h3 className="mb-3 text-lg font-semibold">{uc.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {uc.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 03e — Evaluation (only renders when evaluation exists) */}
+      {evaluation && (
+        <section className="relative py-16 px-6">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="text-3xl font-bold text-center mb-6 md:text-4xl">
+              {evaluation.title}
+            </h2>
+            {evaluation.body.split("\n\n").map((para, i) => (
+              <p
+                key={i}
+                className="mb-4 text-lg leading-relaxed text-muted-foreground text-center"
+              >
+                {para}
+              </p>
+            ))}
+          </div>
+        </section>
       )}
 
       {/* 04 — Process */}
