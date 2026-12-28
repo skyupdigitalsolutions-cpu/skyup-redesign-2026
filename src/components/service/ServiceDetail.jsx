@@ -35,6 +35,14 @@ import {
   Calculator,
   Megaphone,
   Users2,
+  Zap,
+  Users,
+  ShieldCheck,
+  Plug,
+  Wallet,
+  ClipboardCheck,
+  Truck,
+  Headphones,
 } from "lucide-react";
 
 import Header from "@/components/Header";
@@ -68,6 +76,10 @@ const OFFER_ICONS = [
 
 // Icons for new generic card sections (examples, measurement, solutions)
 const SECTION_ICONS = [Briefcase, Globe, Building2, ShoppingCart, Users2, Gauge, TrendingUp, Calculator, Megaphone];
+
+// Icons for custom software sections
+const BENEFIT_ICONS = [Zap, Users, ShieldCheck, Plug, Wallet];
+const USECASE_ICONS = [Truck, Headphones, Building2, Briefcase];
 
 const CONTACT = "/contact";
 
@@ -240,17 +252,23 @@ export default function ServiceDetail() {
               </p>
             )}
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {customBenefits.points.map((b, i) => (
-                <div
-                  key={i}
-                  className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
-                >
-                  <h3 className="mb-3 text-lg font-semibold">{b.title}</h3>
-                  <p className="text-sm leading-relaxed text-muted-foreground">
-                    {b.desc}
-                  </p>
-                </div>
-              ))}
+              {customBenefits.points.map((b, i) => {
+                const BIcon = BENEFIT_ICONS[i % BENEFIT_ICONS.length];
+                return (
+                  <div
+                    key={i}
+                    className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+                  >
+                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/10">
+                      <BIcon className="h-5 w-5 text-blue-400" />
+                    </div>
+                    <h3 className="mb-3 text-lg font-semibold">{b.title}</h3>
+                    <p className="text-sm leading-relaxed text-muted-foreground">
+                      {b.desc}
+                    </p>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -260,6 +278,9 @@ export default function ServiceDetail() {
       {rightChoice && (
         <section className="relative py-16 px-6">
           <div className="mx-auto max-w-4xl">
+            <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-amber-500/10">
+              <ClipboardCheck className="h-6 w-6 text-amber-400" />
+            </div>
             <h2 className="text-3xl font-bold text-center mb-6 md:text-4xl">
               {rightChoice.title}
             </h2>
@@ -288,17 +309,23 @@ export default function ServiceDetail() {
               </p>
             )}
             <div className="grid gap-6 md:grid-cols-2">
-              {useCases.points.map((uc, i) => (
-                <div
-                  key={i}
-                  className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
-                >
-                  <h3 className="mb-3 text-lg font-semibold">{uc.title}</h3>
-                  <p className="text-sm leading-relaxed text-muted-foreground">
-                    {uc.desc}
-                  </p>
-                </div>
-              ))}
+              {useCases.points.map((uc, i) => {
+                const UIcon = USECASE_ICONS[i % USECASE_ICONS.length];
+                return (
+                  <div
+                    key={i}
+                    className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm"
+                  >
+                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-500/10">
+                      <UIcon className="h-5 w-5 text-emerald-400" />
+                    </div>
+                    <h3 className="mb-3 text-lg font-semibold">{uc.title}</h3>
+                    <p className="text-sm leading-relaxed text-muted-foreground">
+                      {uc.desc}
+                    </p>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -308,6 +335,9 @@ export default function ServiceDetail() {
       {evaluation && (
         <section className="relative py-16 px-6">
           <div className="mx-auto max-w-4xl">
+            <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-violet-500/10">
+              <Gauge className="h-6 w-6 text-violet-400" />
+            </div>
             <h2 className="text-3xl font-bold text-center mb-6 md:text-4xl">
               {evaluation.title}
             </h2>
