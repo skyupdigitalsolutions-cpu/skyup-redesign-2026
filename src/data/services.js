@@ -35,7 +35,8 @@ export const SERVICES = [
     ],
     heroHeadline: "Custom Software Development Company in Bangalore",
     heroTagline: "Custom software that fits your business — not the other way around.",
-    heroSubline: "SkyUp Digital Solutions is a custom software development company in Bangalore, helping businesses simplify operations, automate workflows, and improve productivity with secure and scalable software solutions.",
+    heroSubline: "SkyUp Digital Solutions in Bangalore is a custom software development company, helping businesses simplify operations, automate workflows, and improve productivity with secure and scalable software solutions.",
+    heroSublineLink: { text: "SkyUp Digital Solutions in Bangalore", href: "/" },
     painPoints: {
       title: "Tailored Software Solutions for Your Business",
       intro: "Every business has its own way of managing customers, approvals, stock, services and reporting. When ready-made applications cannot support an important workflow, custom software can bring the right information and tasks together.\n\nSkyUp Digital Solutions in Bangalore helps businesses to plan and develop software shaped around their operational needs, from customer relationship management systems to business applications and integrations.\n\nWe begin by understanding how your team works, which problems matter most and what success should look like. The goal is not to add technology for its own sake, but to build a useful system that people can adopt and maintain.",
@@ -147,7 +148,8 @@ export const SERVICES = [
     ],
     heroHeadline: "Mobile App Development Company in Bangalore",
     heroTagline: "Mobile apps that work beautifully and grow your business.",
-    heroSubline: "SkyUp Digital Solutions helps businesses turn their ideas into powerful mobile applications. As a mobile app development company in Bangalore, we build secure, scalable, and easy-to-use apps that improve customer engagement and drive business growth.",
+    heroSubline: "SkyUp Digital Solutions in Bangalore helps businesses turn their ideas into powerful mobile applications. We build secure, scalable, and easy-to-use apps that improve customer engagement and drive business growth.",
+    heroSublineLink: { text: "SkyUp Digital Solutions in Bangalore", href: "/" },
     painPoints: {
       title: "Custom Mobile Apps Built for Your Business",
       intro: "Whether you need an Android app, iOS app, e-commerce application, or cross-platform mobile app, we develop solutions tailored to your business needs. From intuitive UI/UX design and app development to testing, deployment, and ongoing support, our team handles every stage. We focus on delivering reliable mobile applications that simplify operations, enhance user experience, and support business growth.",
