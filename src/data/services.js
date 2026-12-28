@@ -191,15 +191,40 @@ export const SERVICES = [
       ],
     },
     testimonials: [],
-    faqTitle: "Frequently asked questions about mobile app development",
+    faqTitle: "Frequently asked questions about social media marketing",
     faqs: [
-      { q: "How long does it take to build a mobile app?", a: "Most apps take 8-16 weeks from start to launch. Simple apps can be ready in 6-8 weeks; complex platforms take 16-24 weeks." },
-      { q: "Should I build iOS or Android first?", a: "We recommend React Native for most businesses — one build that runs on both platforms, saving time and cost." },
-      { q: "How much does mobile app development cost?", a: "Most projects start from ₹3-8 lakhs depending on features and platforms. We give a detailed quote after a free discovery call." },
-      { q: "Do I own the app after it's built?", a: "Yes — 100% source code and IP ownership. No licensing fees or lock-in." },
-      { q: "Can you add my app to the App Store and Play Store?", a: "Yes — we handle the full submission process, including optimisation for discovery in both stores." },
-      { q: "Can you update and maintain the app after launch?", a: "Yes — we offer ongoing maintenance covering OS updates, new features, bug fixes, and performance monitoring." },
-      { q: "What technology do you use?", a: "React Native for cross-platform, Swift for iOS, Kotlin for Android — chosen based on your specific project needs." },
+      {
+        q: "What is social media marketing?",
+        a: "Social media marketing is planning, creating, and managing content and paid campaigns across platforms like Instagram, Facebook, YouTube, and LinkedIn to build audience, engagement, and leads for your business.",
+      },
+      {
+        q: "Which social media platforms should my business be on?",
+        a: "It depends on your audience and industry. We recommend a focused mix rather than every platform — for example Instagram and Facebook for D2C and local businesses, LinkedIn for B2B, and YouTube for video.",
+      },
+      {
+        q: "How often should we post on social media?",
+        a: "Consistency matters more than volume. We plan a monthly content calendar with a sustainable posting frequency per platform, based on your goals and capacity.",
+      },
+      {
+        q: "Does social media marketing generate leads, not just followers?",
+        a: "Yes. With the right content strategy, clear calls-to-action, and tracking, social media can drive enquiries, WhatsApp messages, and qualified leads — not just vanity metrics.",
+      },
+      {
+        q: "What is the difference between organic and paid social media?",
+        a: "Organic social builds audience and trust through regular content, while paid social uses ad budget to reach targeted audiences faster. Most brands use both together.",
+      },
+      {
+        q: "Do you create the content, or do we?",
+        a: "We handle strategy, content creation (graphics, reels, and copy), scheduling, and community management. You approve the monthly calendar before anything is published.",
+      },
+      {
+        q: "How do you measure social media marketing results?",
+        a: "We report on reach, engagement, follower growth, lead volume, and cost per lead each month — the metrics tied to business outcomes, not just likes.",
+      },
+      {
+        q: "How is social media marketing different from performance marketing?",
+        a: "Social media marketing builds an engaged audience and brand presence across platforms; performance marketing focuses on paid campaigns optimised purely for measurable conversions. They work best together.",
+      },
     ],
     cta: {
       title: "Get a free consultation for your mobile app",
@@ -231,123 +256,134 @@ export const SERVICES = [
       "Local SEO — Google Business Profile & citations",
       "Reporting — monthly rank tracking & analytics",
     ],
-    heroHeadline: "Rank Higher, Get Found, Grow Faster with Expert SEO",
+    heroHeadline: "SEO Services in Bangalore",
+    heroTagline: "Get Found. Attract More Customers. Grow Your Business.",
     heroSubline:
-      "We build SEO that keeps working while you sleep. As an SEO agency in Bangalore, Skyup focuses on lasting visibility, stronger rankings, and measurable business growth.",
+      "Are customers searching for your services but finding other businesses first? SkyUp Digital Solutions in Bangalore provides SEO services to help businesses improve how their websites are discovered, understood and used. Our work brings together keyword research, technical SEO, useful content and local search improvements, with attention to enquiries and business outcomes—not just rankings.",
+    heroSublineLink: { text: "SkyUp Digital Solutions in Bangalore", href: "/" },
     painPoints: {
-      title: "Your competitors are ranking. You're stuck on page 3.",
+      title: "What Is SEO and Why Does Your Business Need It?",
       intro:
-        "You've posted blogs. Maybe hire a freelancer. But traffic stays flat, leads don't come from search, and nobody can explain why. It's frustrating—and it's fixable.",
+        "Search Engine Optimisation (SEO) is the process of improving a website so that search engines can access relevant pages and people can find useful answers to their searches. It involves technical foundations, page content, website structure and signals of credibility. SEO is not a one-time trick or a guaranteed way to obtain a specific Google ranking.",
       points: [
         {
-          title: "Not visible on Google",
-          desc: "If you're not on Google's first page, you're invisible to 90% of searchers. Smart companies invest in SEO to get discovered where their customers are already looking.",
+          title: "Improved Search Visibility",
+          desc: "Help relevant pages become more discoverable for searches that match your services. A higher position for a particular keyword is not guaranteed.",
         },
         {
-          title: "Content that goes nowhere",
-          desc: "Blogs built without SEO keyword research, a bad structure, or a weak technical SEO foundation.",
+          title: "More Relevant Organic Traffic",
+          desc: "Give people a route to your website through unpaid search results, reducing the need to purchase every visit.",
         },
         {
-          title: "No reporting, no clarity",
-          desc: "You don’t know what’s working. Old agency reports were extremely difficult. We make each SEO audit report simple, so you always know where you stand for growth.",
+          title: "Qualified Lead Opportunities",
+          desc: "Connect service information with enquiries from people actively researching solutions; measure lead suitability, not only form volume.",
         },
         {
-          title: "Locked into contracts",
-          desc: "Paying month after month with no evidence your SEO services in Bangalore are going the right direction?",
+          title: "Better Local Visibility",
+          desc: "Help customers understand where you operate and which services you provide through accurate local information.",
         },
       ],
     },
     offerings: {
-      title: "Visibility That Covers All Corners of Your SEO",
+      title: "SEO Services We Offer",
+      subtitle: "The scope of work depends on your site, industry, priorities and agreed package. The activities below are possible components of a SkyUp Digital Solutions SEO engagement.",
       points: [
         {
-          title: "Technical SEO Audit & Fixes",
-          desc: "We crawl your site to determine what is causing your website to slow down or even prevent Google from crawling it. Faster load times, a cleaner structure, and improved crawlability with advanced technical SEO improvements and professional SEO audit tools.",
+          title: "Keyword Research and Search Intent",
+          desc: "Identify terms people use when researching, comparing or purchasing your services. Group similar searches into page topics, decide which page should answer each intent and avoid creating several competing pages for the same question.",
         },
         {
-          title: "Keyword Research & Strategy",
-          desc: "We find out what your buyers are searching for. The keywords we target with our SEO are keywords with high intent, which means that these keywords will generate the traffic that is relevant, not random.",
+          title: "Technical SEO and Website Audits",
+          desc: "Review crawlability, indexability, server responses, canonical URLs, redirect chains, XML sitemaps, internal links, mobile rendering and relevant performance issues. Record problems, prioritise fixes and confirm whether changes work after implementation.",
         },
         {
-          title: "On-Page Optimisation",
-          desc: "Whether it's the type of tags or internal links, all the pages are holding the search engines hostage as authoritative. Smart on-page SEO utilizes your existing content and optimises it.",
+          title: "On-Page SEO and Content Optimisation",
+          desc: "Improve page titles, headings, service descriptions, supporting content, image descriptions and contextual internal links. Make each page genuinely helpful to visitors instead of repeating location or service keywords unnaturally.",
         },
         {
-          title: "Content Strategy & Creation",
-          desc: "We craft strategic content that ranks, performs, and converts. Every piece aligns search intent with business goals and proven tactics, creating a cohesive content ecosystem where each asset supports and strengthens the others.",
+          title: "Local SEO and Google Business Profile",
+          desc: "For genuine local businesses, maintain accurate contact and service information, relevant location content and appropriate Google Business Profile details. Encourage authentic customer reviews through acceptable practices.",
         },
         {
-          title: "Link Building",
-          desc: "Outreach and digital PR efforts will result in links pointing to our website, either organically or by us reaching out to other sites to offer our own. Off-Page SEO helps build your website's authority — which will help grow your ranking potential. ",
+          title: "Off-Page SEO and Ethical Link Earning",
+          desc: "Build discoverability and reputation through useful resources, relevant mentions and legitimate industry relationships. Avoid paid link schemes, fabricated reviews or tactics designed to manipulate search ranking systems.",
         },
         {
-          title: "Local SEO",
-          desc: "We optimize your business for local searches, making it easy for nearby customers to find you on Google Search and Maps. Through local keywords, Google Business Profile, and citations, we drive more calls, leads, and visitors to you.",
+          title: "Content Strategy, AEO and GEO",
+          desc: "Organise information so customers can find direct answers, useful comparisons and credible explanations. Answer Engine Optimisation (AEO) emphasises clear answers; Generative Engine Optimisation (GEO) is intended to make reliable content understandable in AI-assisted discovery.",
         },
         {
-          title: "E-Commerce SEO",
-          desc: "Simplified product pages, category pages, and site structure for D2C brands. Increased organic product discovery, reduced ad spend, and increased SEO ranking performance.",
-        },
-        {
-          title: "Monthly SEO Reporting",
-          desc: "Monthly reporting of dashboards, rankings, traffic, and leads in a non-technical way. Only the numbers that impact your business.",
+          title: "SEO Measurement and Reporting",
+          desc: "Monitor page-level impressions, clicks, meaningful organic visits, enquiry submissions and qualified leads when the relevant systems are available. Explain the limits of attribution and distinguish activity completed from results achieved.",
         },
       ],
     },
     processIntro:
-      "Yes, we are an SEO agency in Bangalore and have a scientific approach to SEO and follow data-driven processes so that we can ensure consistent and measurable results to each and every client.",
+      "As a software, AI and digital growth partner, SkyUp Digital Solutions in Bangalore can coordinate SEO recommendations with website development and lead tracking where those services form part of the agreed scope.",
+    processTitle: "How SkyUp Digital Solutions Plans and Delivers SEO Work",
     process: [
       {
-        title: "Website SEO Audit",
-        desc: "We analyze your website and its technical condition, on-page parameters, website quality, profile of backlinks, and competitive analysis. It means that you have a goal, and a goal is accompanied by the things that you’re going to do to overcome it. ",
+        title: "Understand Your Business and Audience",
+        desc: "Review priority services, customer profiles, service locations, competitive context, enquiry goals and website access.",
       },
       {
-        title: "Keyword Research & Mapping",
-        desc: "Our SEO specialists have the capacity and expertise to perform an extensive keyword analysis to find the high-priority, high-intent keyword phrases your audience is searching for. Then we put keywords on the right pages of your website, and we do it strategically.",
+        title: "Audit the Website and Establish a Baseline",
+        desc: "Check existing Google Search Console and analytics data where available. Record page coverage, current organic traffic, enquiries, technical issues and content gaps.",
       },
       {
-        title: "SEO Strategy & Planning",
-        desc: "The results of these plus keyword research help us develop a customized SEO strategy, which in the short term will provide us with immediate results but in the long term, better ranking. Your tactics will depend on your objectives, competitors, and industry.",
+        title: "Build a Prioritised SEO Plan",
+        desc: "Map keywords and intent to pages, identify fixes and divide actions into quick technical corrections, content work and longer-term improvements.",
       },
       {
-        title: "On-Page Optimisation",
-        desc: "All on-page optimizations performed in the audit, including all optimized content, fixes, optimized navigational links, etc., are performed.",
+        title: "Implement SEO Improvements",
+        desc: "Coordinate page updates, technical fixes, internal linking, local search information and content publishing with the relevant website owners.",
       },
       {
-        title: "Off-Page SEO & Link Building",
-        desc: "We use white hat off-page SEO techniques to get good quality backlinks from authoritative and relevant sites, which help enhance search ranking and domain authority.",
+        title: "Test and Verify Changes",
+        desc: "Confirm that key pages render correctly, links work, canonical signals are consistent and measurement events are functioning. Allow for recrawling and indexing delays.",
       },
       {
-        title: "Reporting & Continuous Improvement",
-        desc: "Unabridged monthly reports on keywords, visits, leads, and ROI will be provided. SEO marketing is a continuous process — we continuously work on strategies based on the real data.",
+        title: "Report, Learn and Improve",
+        desc: "Compare clicks, queries, conversions and qualified leads against the baseline; document completed work, remaining issues and the next priorities.",
       },
     ],
     whyChooseUs: {
-      title: "Why brands choose Skyup for SEO",
+      title: "Benefits of SEO for Your Business",
       points: [
         {
-          title: "You always know what you're paying for",
-          desc: "There are no optimizations; all deliverables are known in advance.",
+          title: "Stronger Brand Credibility",
+          desc: "Provide accurate company information, useful explanations and verifiable evidence that support customer trust.",
         },
         {
-          title: "No pressure, no lock-in",
-          desc: "Our work is on a monthly basis. If we are not delivering, then you can walk away. We can assure you we don't lock you into a contract.",
+          title: "Improved Website Experience",
+          desc: "Resolve confusing navigation, broken links and usability barriers that can prevent visitors from finding information or completing enquiries.",
         },
         {
-          title: "ROI is the only metric we care about",
-          desc: "We’re not gamblers. We measure organic traffic, qualified leads, revenue influence, and the tangible benefits of SEO and how they translate to your business.",
+          title: "Potentially Lower Dependence on Paid Ads",
+          desc: "A useful organic presence may diversify acquisition channels over time, although SEO itself requires ongoing resources and no cost saving is assured.",
         },
         {
-          title: "Industry-leading tools, real expertise",
-          desc: "We leverage Ahrefs, Semrush, Screaming frog, Google Analytics, and more — but strategy always leads. As Bangalore's results-driven SEO experts, we use the right tools, not the most tools.",
+          title: "Long-Term Growth Opportunities",
+          desc: "Maintain useful pages and improve them as customer questions change, creating opportunities for future discovery and enquiries.",
         },
       ],
     },
     // Case study removed pending a real, verifiable client result (EEAT).
-    // Do not add invented metrics (traffic, ad spend, backlink counts, etc.).
     caseStudy: null,
-    // Testimonial removed pending a real, attributable client quote (EEAT).
     testimonial: null,
+    seoExamples: {
+      title: "Practical Examples of Where SEO Can Help",
+      intro: "These are illustrative scenarios, not descriptions of completed SkyUp Digital Solutions client projects.",
+      points: [
+        { title: "Local Professional or Clinic", desc: "Clear service pages, legitimate location details, appointment instructions and answers to common customer questions can improve usefulness for local searchers. Regulated claims require appropriate review." },
+        { title: "B2B Software or Industrial Services", desc: "Specific application pages, accurate technical information, helpful comparisons and evidence-backed examples can support decision-makers with complex purchasing needs." },
+        { title: "Retail and eCommerce", desc: "Understandable categories, useful product descriptions, indexable product pages and careful management of out-of-stock or duplicate URLs can improve discovery and navigation." },
+      ],
+    },
+    seoMeasurement: {
+      title: "How We Measure SEO Performance",
+      body: "Useful measures include Google Search Console impressions and clicks, relevant queries, indexed landing pages, organic sessions, enquiry forms, calls, WhatsApp click events and qualified leads.\n\nNot every visit becomes a lead, and not every lead becomes a sale. Where CRM data is available, connect lead outcomes to sources carefully and document attribution limitations.\n\nThe SEO executive should report completed actions separately from observed outcomes. Position changes and traffic fluctuations are diagnostic information, not business results on their own.",
+    },
     faqTitle: "Honest answers to your questions",
     faqs: [
       {
@@ -392,9 +428,10 @@ export const SERVICES = [
       },
     ],
     cta: {
-      title: "Ready to stop paying for every click?",
+      title: "Discuss Your SEO Requirements With SkyUp Digital Solutions",
       subtitle:
-        "No contracts. No jargon. Just a free audit and a plan that makes sense.",
+        "Tell us which services you want customers to discover, where you operate and what happens after someone contacts your business. SkyUp Digital Solutions in Bangalore can review the information available, explain likely priorities and discuss an appropriate SEO scope and measurement plan.",
+      ctaLabel: "Request an SEO Consultation",
     },
     related: [
       {
@@ -442,110 +479,66 @@ export const SERVICES = [
       ],
     },
     heroHeadline:
-      "Grow Faster with Professional Social Media Marketing Services in Bangalore",
+      "Social Media Marketing Services in Bangalore",
+    heroTagline: "Reach the right audience. Build your brand. Create meaningful customer connections.",
     heroSubline:
-      "Drive real business growth with data-driven social media strategies for businesses and brands in Bangalore. At Skyup Digital Solutions we don’t just manage your social media, we make it your most powerful sales and branding channel. ",
+      "Posting regularly but not seeing the response you expected? SkyUp Digital Solutions in Bangalore provides social media marketing services for businesses that want a clearer message, consistent content and better ways for interested customers to get in touch. We combine social media strategy, content creation, reels, channel management and performance reviews to help your brand communicate with the people who matter to your business.",
+    heroSublineLink: { text: "SkyUp Digital Solutions in Bangalore", href: "/" },
     painPoints: {
-      title:
-        "Your competitors are getting attention. You’re still posting with no leads.",
-      intro:
-        "You’ve posted reels, creatives, and offers. Maybe even hired a designer. But reach stays low, enquiries don’t come, and nobody knows what content is actually working. It’s frustrating — and it’s fixable.",
+      title: "What Is Social Media Marketing and How Can It Help Your Business?",
+      intro: "Social media marketing is the planned use of social platforms to inform, engage and communicate with an audience. It can support brand discovery, product education, community relationships, website visits and enquiries. Results depend on audience relevance, the offer, consistency, budget and how enquiries are handled after someone responds.\n\nA strong social media presence is not only about follower counts. It should help potential customers understand what you offer, why it is relevant and what they can do next.",
       points: [
-        {
-          title: "Posting but no enquiries",
-          desc: "You’re active on social media, but your posts are not turning viewers into calls, WhatsApp messages, or leads. Without the right content strategy, posting becomes activity without business results.",
-        },
-        {
-          title: "Low reach and engagement",
-          desc: "Your content is not reaching the right audience, or people are scrolling past without taking action. Strong social media needs hooks, storytelling, consistency, and platform-specific content.",
-        },
-        {
-          title: "Good designs, weak strategy",
-          desc: "Attractive posts alone don’t generate customers. Your content needs a clear message, customer pain points, service positioning, trust-building, and a strong call-to-action.",
-        },
-        {
-          title: "No tracking, no clarity",
-          desc: "You don’t know which post, reel, campaign, or platform is bringing enquiries. Without proper reporting, you keep posting randomly without knowing what is actually growing your business.",
-        },
+        { title: "Increased Brand Awareness", desc: "Help relevant people recognise your business, services and brand identity through consistent, useful communication." },
+        { title: "Qualified Lead Generation", desc: "Direct interested visitors to an enquiry form, WhatsApp conversation, booking option or relevant service page—and assess whether each lead fits your requirements." },
+        { title: "Better Customer Relationships", desc: "Answer common questions, respond thoughtfully and keep customers informed without relying only on promotional posts." },
+        { title: "Increased Website Traffic", desc: "Give users clear reasons to explore a product, service, guide or landing page on your website." },
       ],
     },
     offerings: {
-      title: "Our Social Media Marketing Services in Bangalore",
-      subtitle:
-        "Skyup Digital Solutions, a social media marketing agency in Bangalore offers social media marketing solutions, and is focused on performance, not activity. Every strategy we have is based upon your business goals, your audience's actions and intelligence provided by the platform.",
+      title: "Our Social Media Marketing Services",
+      subtitle: "SkyUp Digital Solutions in Bangalore combines the following services according to the agreed scope. Each business needs a different balance of strategy, creative work, publishing and measurement.",
       points: [
-        {
-          title: "Social Media Strategy & Content Planning",
-          desc: "We develop platform strategies based on research, competitor analysis, and keyword intelligence. This includes your content pillars, posts schedule, brand voice and a monthly content calendar; so that your team never has to panic for ideas.",
-        },
-        {
-          title: "Content Creation — Short-Form Video, Reels & Graphics",
-          desc: "We create platform-specific content strategies that are informed by audience research, competitor analysis, and keyword intelligence. This means deciding what your content pillars are, how often you’re going to post, what your brand voice will be, and creating a content calendar on a monthly basis — so your team isn’t left scrambling to come up with ideas.",
-        },
-        {
-          title: "Community Management & Audience Engagement",
-          desc: "Attracting followers is just as crucial as cultivating a loyal community. All comments, DMs, mentions and conversations in the community are managed, helping you to be responsive, human and trustworthy at all times.",
-        },
-        {
-          title: "Paid Social Media Advertising",
-          desc: "Our paid social team builds and deploys social media ads that meet our client's objectives – whether it's getting them qualified leads, sales, or brand awareness, all of which at an optimal cost per qualified lead (CQL). Continuous monitoring, streamlining and recording of all currencies.",
-        },
-        {
-          title: "Analytics, Reporting & Optimisation",
-          desc: "We're not just giving you vanity metrics. Our monthly reports provide you with high-level metrics of reach, engagement rate, lead quality, cost per lead, follower growth and conversion attribution so you can see ROI and know what to do next every month.",
-        },
+        { title: "Social Media Strategy and Platform Selection", desc: "We begin with your customers, business goals, competitors and existing profiles. Instagram and Facebook may support visual discovery and customer communication; LinkedIn can be useful for professional and B2B audiences; YouTube supports longer explanations and video discovery; Pinterest can help showcase visual ideas and product inspiration." },
+        { title: "Social Media Content Planning and Creation", desc: "A practical content calendar brings together useful posts, product or service explanations, customer questions, timely updates and relevant calls to action. SkyUp’s proposed scope includes captions, static creatives, carousels and other approved formats that communicate your brand consistently." },
+        { title: "Reels, Short Videos and Visual Storytelling", desc: "Short videos can demonstrate a product, answer a customer question, explain a process or show the people behind a business. Clear framing, readable on-screen captions and a useful first few seconds make content easier to follow." },
+        { title: "Social Media Management and Audience Engagement", desc: "Publishing is only one part of social media management. Comments, direct messages, enquiry routing and review processes need clear responsibilities. We help establish an agreed publishing and response workflow." },
+        { title: "Paid Social Media Advertising", desc: "Organic posts build an ongoing brand presence, while paid social ads use a separate advertising budget to reach selected audiences. Where paid campaigns are included, objectives, targeting, creative tests, tracking and reporting should be stated separately." },
+        { title: "Performance Tracking and Continuous Improvement", desc: "We review results that relate to your goal—such as relevant reach, engaged viewers, profile visits, website clicks, enquiries and qualified leads where tracking is available. Reports distinguish organic results from paid advertising." },
       ],
     },
-    processIntro:
-      "All Skyup Digital Solutions client engagements have a proven, repeatable process that removes any guesswork and guarantees your social media investment provides compounding returns.",
-    processTitle: "How We Work — Our 5-Step Social Media Marketing Process",
+    processIntro: "From Instagram and Facebook to LinkedIn, YouTube and Pinterest, we select channels based on your audience and goals—not because every business needs to be everywhere.",
+    processTitle: "How Our Social Media Marketing Process Works",
     process: [
-      {
-        title: "Discovery & Social Media Audit",
-        desc: "We start with an in-depth review of your current social media footprint – identifying what's successful, what isn't and where your greatest potential is. You are compared with the competition in Bangalore and your industry.",
-      },
-      {
-        title: "Goal Setting & Strategy Development",
-        desc: "Based on the audit insight, we set clear KPIs (reach, engagement, lead volume, cost per lead or revenue) and develop a strategy that can be executed over a 90-day period that is aligned to your business goals. You will be shown this strategy for your review prior to creating any content.",
-      },
-      {
-        title: "Content Creation & Calendar Approval",
-        desc: "All content is created in an isolated batch session for quality and consistency. Each post is reviewed and approved before it's published, so you always have the final say on what's created, and we take the burden of doing the work.",
-      },
-      {
-        title: "Publishing, Engagement & Community Building",
-        desc: "They're published at the optimum time for algorithmic reach, they're actively involved with your audience and they're responding to inbound requests on all channels, meaning your social pages are live business tools.",
-      },
-      {
-        title: "Measure, Report & Optimise",
-        desc: "Every month we send you a simple performance report that gives you the main metrics, the insights and our recommended optimisations for the next month. Strategy is always evolving, we tailor it as platform evolves and audience behaviour changes.",
-      },
+      { title: "Understand Your Business and Audience", desc: "Review your brand, customer questions, competitors, present channels, objectives and available content material." },
+      { title: "Plan Platforms, Content and Deliverables", desc: "Agree audience segments, priority platforms, content themes, publication calendar, formats, account access, approval owners and delivery responsibilities." },
+      { title: "Create, Review and Publish Content", desc: "Develop approved graphics, captions, videos or reels; carry out quality checks and publish according to the agreed calendar." },
+      { title: "Manage Enquiries and Engagement", desc: "Apply defined responsibilities for comments, messages, escalation, leads and handover to your staff or CRM." },
+      { title: "Review Results and Improve", desc: "Report meaningful results, discuss audience feedback, test appropriate topics and refine the plan. Paid campaigns should be reported separately." },
     ],
     whyChooseUs: {
-      title:
-        "Why Choose Skyup Digital Solutions as Your Social Media Marketing Agency in Bangalore?",
+      title: "Benefits of Social Media Marketing for Your Business",
       points: [
-        {
-          title: "Content That Engages & Converts",
-          desc: "Our team produces creative pieces, reels, videos and engaging copy that engage and inspire response.",
-        },
-        {
-          title: " Platform-Specific Expertise",
-          desc: "From Facebook and Instagram to LinkedIn and YouTube, we tailor campaigns to each platform for maximum reach and engagement.",
-        },
-        {
-          title: "Performance Tracking & Reporting",
-          desc: "All campaigns are data supported. Key metrics monitored, performance analysed and strategies optimised for better results.",
-        },
-        {
-          title: "Lead Generation Focus",
-          desc: "We develop social media marketing campaigns that attract the right visitors to your site, capture leads and enhance your conversions for your business.",
-        },
+        { title: "Higher Reach and Engagement", desc: "Use formats and topics that encourage appropriate viewers to watch, respond, save or share content." },
+        { title: "Targeted Advertising", desc: "When included in scope, paid social campaigns can reach chosen audiences using platform-supported targeting and measured conversion objectives." },
+        { title: "Improved Sales Opportunities", desc: "Make it easier for prospective customers to understand an offer and contact the sales team; actual sales also depend on pricing, demand and follow-up." },
+        { title: "Measurable Business Growth", desc: "Compare relevant indicators over time and connect social activity with enquiries or revenue when trustworthy tracking data is available." },
       ],
     },
-    // Case study & testimonial removed pending real, verifiable SMM results (EEAT).
     caseStudy: null,
     testimonial: null,
+    smmExamples: {
+      title: "Practical Social Media Marketing Examples",
+      intro: "These are illustrative examples, not claims about completed SkyUp customer projects.",
+      points: [
+        { title: "Retail and Apparel Brand", desc: "A clothing business might combine product close-ups, fabric and fit explanations, styling reels, stock-availability information and links to product pages. This can help customers assess a product before making an enquiry or purchase." },
+        { title: "Restaurant or Hospitality Business", desc: "A local restaurant might use original food photographs, short preparation videos, accurate menu updates, location details and clear reservation or enquiry actions. Success should be evaluated beyond video views—for example, relevant direction requests or tracked bookings where available." },
+        { title: "Professional or B2B Services", desc: "A service company might answer common purchasing questions on LinkedIn, share practical examples of its process and link to detailed service pages." },
+      ],
+    },
+    smmMeasurement: {
+      title: "How Do We Measure Social Media Marketing Performance?",
+      body: "The right metrics depend on your objective. Awareness can be evaluated through relevant reach and recognition indicators; engagement through meaningful interactions, saves and responses; traffic through tagged website visits; lead generation through enquiries and qualified leads. Where reliable sales data exists, downstream conversions can also be assessed. Organic performance and paid advertising performance should never be blended without explanation.",
+    },
     faqTitle: "Frequently asked questions about social media marketing",
     faqs: [
       {
@@ -582,9 +575,9 @@ export const SERVICES = [
       },
     ],
     cta: {
-      title: "Ready to turn social media into a growth channel?",
-      subtitle:
-        "Get a free social media audit and a content plan built around your business goals — no lock-in, no vanity metrics, just content that drives enquiries.",
+      title: "Build a More Purposeful Social Media Presence With SkyUp Digital Solutions",
+      subtitle: "Whether you want to make your business better known, explain your services more clearly or create a more reliable route from content to enquiries, SkyUp Digital Solutions in Bangalore can discuss a strategy suited to your audience and resources. Tell us what you sell, who you want to reach and how you currently handle customer enquiries.",
+      ctaLabel: "Request a Social Media Marketing Consultation",
     },
     related: [
       {
@@ -621,148 +614,82 @@ export const SERVICES = [
       "Landing pages — built for Quality Score & conversion",
       "Weekly optimisation & transparent reporting",
     ],
-    heroHeadline: "PPC Company in Bangalore that turns ad spend into revenue",
-   heroSubline: "Skyup is a Bangalore PPC agency built for one goal: making every ad rupee count. Our PPC campaigns have generated ₹38.6L+ in real client revenue — ₹20L+ for a real-estate developer and ₹18.6L+ for an education client's admissions.",
-    // Stats removed pending real, verifiable figures (EEAT). Do not display client
-    // counts, ad spend, ROAS, or CPL numbers until they can be substantiated.
+    heroHeadline: "Performance Marketing Services in Bangalore",
+    heroTagline: "Spend smarter. Reach the right customers. Measure what matters.",
+    heroSubline: "Are you spending on online ads without knowing which enquiries turn into genuine business opportunities? SkyUp Digital Solutions in Bangalore provides performance marketing services to help businesses plan, launch and improve measurable advertising campaigns. We connect the right audience, useful ad creatives, relevant landing pages and reliable conversion tracking so you can make better decisions about your marketing budget.",
+    heroSublineLink: { text: "SkyUp Digital Solutions in Bangalore", href: "/" },
     statsTitle: "Performance at a glance",
     stats: [],
     overview: [
-      "Performance marketing is advertising where you only pay for measurable actions — a click, a lead, a sale, or an install — and it's driven by data. Unlike traditional advertising, you don't spend up front and hope; every channel is held accountable to a clear business metric.",
-      "As a performance marketing agency in Bangalore, we run paid campaigns on Google Ads, Meta Ads, and LinkedIn Ads — all connected to a single attribution stack, so you always know what's working. The outcome: you stop funding guesswork and start funding growth that compounds month after month.",
+      "Performance marketing is digital advertising managed against defined actions, such as enquiries, bookings, purchases or qualified sales opportunities. Campaigns commonly run on platforms such as Google, Facebook, Instagram and LinkedIn. Results are reviewed using agreed measures and tracking rather than relying only on how many people saw an ad.",
+      "Our approach considers more than clicks and impressions. We look at the quality of enquiries, how quickly they are followed up and, where sales data is available, which campaigns contribute to customers and revenue.",
     ],
-    benefitsTitle: "Why performance marketing beats traditional advertising",
+    benefitsTitle: "Benefits of Performance Marketing for Your Business",
     benefits: [
-      {
-        title: "Pay only for outcomes",
-        desc: "Your budget pays for clicks, leads, and conversions — not just eyeballs. We cut wasted impressions from your media plan.",
-      },
-      {
-        title: "Complete attribution visibility",
-        desc: "See exactly which keyword, creative, or audience led to each sale, down to the last touchpoint.",
-      },
-      {
-        title: "Real-time optimisation",
-        desc: "Campaigns can be paused, scaled, or redirected within hours — no fixed spends you can't control mid-flight.",
-      },
+      { title: "Reach More Relevant Prospects", desc: "Focus on people who match your service, geography and buying criteria. Define what counts as a qualified lead so sales teams do not treat every form submission as equal." },
+      { title: "Make Better Use of Advertising Budgets", desc: "Review search terms, creative, placements and lead quality to identify areas where spend may be better allocated. Improving ROAS is a goal, not a guaranteed result." },
+      { title: "Measure Performance and Scale Responsibly", desc: "Track impressions, clicks, costs, enquiries, lead qualification, purchases or bookings according to the business goal. Reporting should distinguish platform-attributed results from verified sales." },
     ],
     offerings: {
-      title: "Our performance marketing services — Google, Meta & LinkedIn Ads",
+      title: "Our Performance Marketing Services",
+      subtitle: "SkyUp Digital Solutions in Bangalore plans advertising around your business objective, target market, budget and ability to respond to enquiries. The appropriate platform mix depends on where customers discover, compare and buy your services.",
       points: [
-        {
-          title: "Google Ads — capture demand at the moment of intent",
-          desc: "Search, Shopping & Performance Max, Display & remarketing, and YouTube — plus Smart Bidding (Target ROAS/CPA). Every campaign optimised for Quality Score, lower CPC, and conversions, with product-level ROAS tracking for e-commerce.",
-        },
-        {
-          title: "Meta Ads — scale revenue on Facebook & Instagram",
-          desc: "Full-funnel TOFU/MOFU/BOFU strategy, lookalike and retargeting audiences, systematic creative testing (8-12 variants per cycle), DPA & catalogue for e-commerce, and server-side Pixel + CAPI for clean post-iOS tracking.",
-        },
-        {
-          title: "LinkedIn Ads — B2B lead generation that fills your pipeline",
-          desc: "Account setup and funnel strategy, sponsored content, Lead Gen Forms, Message & Conversation Ads, ABM and job-title targeting, plus retargeting — tuned for consistent, lower CPL.",
-        },
+        { title: "Google Ads and PPC Advertising", desc: "Reach people searching for products or services related to your business through relevant keywords, ad copy and landing pages. Campaign planning may include Search and other Google Ads formats where suitable; account structure, negative keywords, location settings and conversion tracking are reviewed according to the campaign objective." },
+        { title: "Meta Ads: Facebook and Instagram", desc: "Run Facebook and Instagram campaigns for awareness, enquiries, website actions or sales. Creative variations, audience signals, placements and the customer's next step are planned together. We review meaningful lead and sales outcomes, not just likes or inexpensive traffic." },
+        { title: "LinkedIn Ads for Relevant B2B Audiences", desc: "For suitable business-to-business services, LinkedIn advertising can reach professional audiences with specialised messages. Because costs and sales cycles differ by industry, suitability should be assessed against budget, deal value and lead quality before launch." },
+        { title: "Audience Research, Remarketing and Creative Testing", desc: "Customer research helps shape ad messages and relevant offers. Where permitted by platform policy, privacy requirements and consent, remarketing can re-engage eligible audiences. Campaign experiments can test creatives, offers, audiences and landing pages." },
+        { title: "Landing Page Optimisation and Conversion Tracking", desc: "A focused landing page should clearly explain the offer and make it easy to enquire, book or purchase. Tracking can distinguish clicks, forms, calls and sales-stage updates, subject to the available data and privacy settings." },
       ],
     },
+    processTitle: "How SkyUp Digital Solutions Plans and Manages Your Advertising Campaigns",
     process: [
-      {
-        title: "Discovery & Full Account Audit",
-        desc: "We review existing Google, Meta, and LinkedIn accounts, your GA4 link, conversion funnel, and past CPL/ROAS — spotting budget leaks, tracking gaps, and quick wins before a rupee is spent.",
-      },
-      {
-        title: "Strategy & Channel Planning",
-        desc: "An account-level strategy targeting your CAC, LTV, and funnel stages — with budget split across channels and KPI targets, audience strategy, and creative briefs per channel.",
-      },
-      {
-        title: "Creative, Copy & Landing Page Development",
-        desc: "Our team produces ad copy and creative for every channel in parallel, plus dedicated landing pages built for Quality Score and conversion rate.",
-      },
-      {
-        title: "Launch, Track & Optimise in Real Time",
-        desc: "Campaigns go live with full Pixel, GA4, and CRM tracking. Bids, audiences, and creatives are adjusted daily, with weekly performance calls — no surprises.",
-      },
-      {
-        title: "Scale Winners, Kill Losers, Report Clearly",
-        desc: "We scale winning campaigns to hit ROAS and CPL targets, and report monthly on spend, revenue, ROAS, CPL, and clear next steps per channel.",
-      },
+      { title: "Understand Your Business and Define the Goal", desc: "Review your product or service, customer profile, locations, existing campaigns, budget and sales process. Decide whether the main outcome is qualified leads, appointments, direct purchases or another measurable action." },
+      { title: "Establish Tracking and Lead Qualification", desc: "Agree the lead definition and set up the available measurement process. Check campaign account access, website events, call or form tracking, analytics, consent needs and CRM handoff where available." },
+      { title: "Develop Ads, Offers and Landing Pages", desc: "Choose appropriate advertising platforms, build relevant messages and creatives, define campaign settings and prepare suitable landing pages. Document the initial assumptions and what will be tested." },
+      { title: "Launch, Monitor and Optimise", desc: "Review ad delivery, search terms, creative response, conversion tracking, cost per enquiry and lead quality. Changes should follow meaningful evidence, not daily fluctuations alone." },
+      { title: "Report and Plan the Next Campaign Cycle", desc: "Summarise spend, actions, qualified enquiries, attributed revenue where reliable, important learning and proposed changes." },
     ],
     toolsTitle: "Tools & integrations we use",
     tools: [
-      "Google Keyword Planner",
-      "Google Ads Editor",
-      "GA4 + Google Ads linking",
-      "Google Merchant Center",
-      "Looker Studio",
-      "Google Tag Manager",
-      "Meta Ads Manager",
-      "Meta Business Suite",
-      "Meta Conversions API",
-      "LinkedIn Campaign Manager",
-      "LinkedIn Insight Tag",
-      "Matched Audiences",
+      "Google Keyword Planner", "Google Ads Editor", "GA4 + Google Ads linking",
+      "Google Merchant Center", "Looker Studio", "Google Tag Manager",
+      "Meta Ads Manager", "Meta Business Suite", "Meta Conversions API",
+      "LinkedIn Campaign Manager", "LinkedIn Insight Tag", "Matched Audiences",
     ],
-    faqTitle: "Frequently asked questions about performance marketing",
+    perfMeasurement: {
+      title: "How Do We Measure Performance Marketing Results?",
+      intro: "Choosing the right numbers matters more than reporting every available metric. Each measure should have a clear definition and a reliable source.",
+      points: [
+        { title: "Cost per Lead (CPL), Cost per Acquisition (CPA) and ROAS", desc: "CPL = advertising spend ÷ leads recorded. CPA = advertising spend ÷ acquisitions as defined for the campaign. ROAS = advertising-attributed revenue ÷ advertising spend; ROAS is not the same as profit or full marketing ROI." },
+        { title: "Lead Quality and Sales Follow-Up", desc: "Review lead-to-qualified-lead rate, time taken to respond, appointment attendance, sales opportunity rate and confirmed sales where business systems allow. Distinguish a missed call or incomplete enquiry from a genuinely qualified opportunity." },
+        { title: "Attribution and Reporting Limitations", desc: "Advertising platforms may report conversions according to their attribution settings. Browser restrictions, consent, delayed purchases and offline sales can affect accuracy. Avoid presenting platform-reported purchases as independently verified sales without reconciliation." },
+      ],
+    },
+    perfExamples: {
+      title: "Where Can Performance Marketing Be Useful?",
+      intro: "The following examples explain possible strategies; they are not verified completed SkyUp client projects.",
+      points: [
+        { title: "Local Hospitality and Service Businesses", desc: "A restaurant or appointment-led service could use location-relevant creative with calls, directions or booking actions. The plan should account for operating hours, serviceable areas and how enquiries are handled." },
+        { title: "Real Estate and High-Consideration Purchases", desc: "A project enquiry campaign could capture location preference, budget range and purchase timeline before handing leads to the sales team. Track qualified enquiries and actual site visits separately rather than treating every form fill as a sale." },
+        { title: "B2B Software and Technical Services", desc: "High-intent Google Search campaigns or selected B2B channels may support consultation requests. Longer sales cycles make CRM follow-up, lead qualification and offline conversion records especially useful." },
+      ],
+    },
+    faqTitle: "Frequently Asked Questions About Performance Marketing",
     faqs: [
-      {
-        q: "What does a PPC company in Bangalore do?",
-        a: "A PPC company in Bangalore plans, launches and optimises paid advertising campaigns on Google, Meta and LinkedIn to generate measurable leads and sales. At Skyup, this means keyword research, ad creation, landing page setup, conversion tracking, and weekly optimisation — so every rupee of ad spend is accountable to a result.",
-      },
-      {
-        q: "How much does PPC cost for a business in Bangalore?",
-        a: "PPC cost has two parts: your ad budget (paid to Google or Meta) and the management fee. Small Bangalore businesses often start with an ad budget of ₹500–₹2,000 per day, scaling as campaigns prove ROI. Management is typically a monthly retainer or a percentage of ad spend.",
-      },
-      {
-        q: "How is a PPC agency different from doing Google Ads myself?",
-        a: "A PPC agency brings structured keyword research, proper conversion tracking, A/B-tested creatives, and ongoing optimisation that most DIY campaigns miss. The result is usually a lower cost-per-lead and less wasted spend — the agency fee is offset by the efficiency gained.",
-      },
-      {
-        q: "How quickly can PPC generate leads?",
-        a: "Unlike SEO, PPC can generate leads within days of launching, because your ads appear immediately for relevant searches. The first 2–4 weeks are a learning phase; performance and cost-per-lead typically improve steadily after that as the campaign is optimised.",
-      },
-      {
-        q: "What are Google Ads?",
-        a: "Paid advertisements that appear on Google Search, YouTube, the Display Network, and partner sites to generate leads, traffic, and sales.",
-      },
-      {
-        q: "How much budget is needed for Google Ads?",
-        a: "It depends on your industry, competition, and goals. Most businesses start with a scalable monthly budget based on target CPL or ROI.",
-      },
-      {
-        q: "How long does Google Ads take to show results?",
-        a: "Google Ads can start generating traffic within days, while optimised conversion performance usually improves within 30-90 days.",
-      },
-      {
-        q: "What are Meta Ads?",
-        a: "Paid campaigns across Facebook and Instagram to increase brand awareness, traffic, leads, and online sales.",
-      },
-      {
-        q: "Are Meta Ads good for lead generation?",
-        a: "Yes — they're highly effective using advanced audience targeting, retargeting, and conversion-focused creatives.",
-      },
-      {
-        q: "Which businesses benefit most from Meta Ads?",
-        a: "E-commerce, real estate, coaches, local businesses, and D2C brands benefit significantly from Facebook and Instagram advertising.",
-      },
-      {
-        q: "What are LinkedIn Ads used for?",
-        a: "Mainly B2B marketing, lead generation, recruitment, brand awareness, and targeting decision-makers.",
-      },
-      {
-        q: "Are LinkedIn Ads better for B2B?",
-        a: "Yes — they offer precise targeting by job title, industry, and company size, making them ideal for B2B campaigns.",
-      },
-      {
-        q: "How expensive are LinkedIn Ads vs Google or Meta?",
-        a: "LinkedIn usually has a higher CPC, but it often generates higher-quality B2B leads and better decision-maker targeting.",
-      },
-      {
-        q: "What is performance marketing?",
-        a: "A digital marketing strategy where campaigns are optimised around measurable results — leads, conversions, sales, and ROI.",
-      },
+      { q: "What is the difference between performance marketing and digital marketing?", a: "Digital marketing is the wider category, including SEO, content, email, social and paid campaigns. Performance marketing concentrates on measurable advertising actions and the cost or value of those actions." },
+      { q: "How are Google Ads and Meta Ads different?", a: "Google Search ads commonly reach people actively looking for a solution. Meta ads can introduce offers to relevant audiences and support awareness, leads or sales. Either can work depending on the product, audience and creative." },
+      { q: "What is the difference between CPL, CPA and ROAS?", a: "CPL measures spend per lead; CPA measures spend per defined acquisition; ROAS compares attributed sales revenue with ad spend. All require consistent tracking definitions." },
+      { q: "Will running paid ads guarantee leads or sales?", a: "No. Outcomes depend on customer demand, budget, competition, creative, landing pages, pricing and follow-up. Campaigns should have clear success measures and regular reviews." },
+      { q: "How much advertising budget should a business start with?", a: "There is no suitable universal amount. Start with the target geography, expected customer value, platform costs, lead-handling capacity and a test budget large enough to learn, then review results before scaling." },
+      { q: "When can I expect performance marketing results?", a: "Ads may begin delivering traffic after launch, but enough data for reliable decisions can take longer. Timing depends on budget, conversion volume, audience size and sales cycle." },
+      { q: "Do I need a website, landing page or CRM?", a: "Not every business requires all three. You need a clear way to explain the offer, capture the chosen action and follow up reliably. A CRM becomes particularly useful when enquiries require multiple contacts or sales stages." },
+      { q: "Can SEO and performance marketing work together?", a: "Yes. Paid campaigns can test offers and bring immediate visibility while SEO develops useful organic pages over time. Shared landing-page insights and consistent measurement can help both." },
+      { q: "What reporting should I ask for?", a: "Request the budget spent, campaign objective, conversion definitions, cost per lead, qualified leads where available, sales feedback and planned optimisation actions—not only impressions and clicks." },
     ],
     cta: {
-      title: "Stop wasting ad spend.",
-      subtitle:
-        "Our free performance marketing audit shows exactly where your spend is being wasted — and a clear, channel-by-channel plan to fix it. No lock-in. No inflated retainers.",
+      title: "Discuss Your Performance Marketing Goals With SkyUp Digital Solutions",
+      subtitle: "Tell us what you sell, whom you want to reach, where you serve customers and how you currently handle enquiries. SkyUp Digital Solutions in Bangalore can discuss a campaign approach, tracking needs and suitable next steps based on your requirements. Any scope, fees and expected reporting should be agreed before work begins.",
+      ctaLabel: "Request a Performance Marketing Consultation",
     },
     related: [
       {
@@ -1598,182 +1525,85 @@ export const SERVICES = [
       "Website redesign & PWAs",
       "CMS, maintenance & support",
     ],
-    heroHeadline:
-      "Web development in Bangalore that drives real business results",
-    heroSubline:
-      "A complete solution for web development — custom websites, CMS platforms, and enterprise web apps. Our experienced developers build digital products that perform, scale, and convert.",
+    heroHeadline: "Web Development Company in Bangalore",
+    heroTagline: "Building websites that attract customers and support business growth.",
+    heroSubline: "Your website should help customers understand what you offer, find the right information and take the next step with confidence. SkyUp Digital Solutions in Bangalore provides web development services, including business websites, eCommerce stores, website redesign and custom web applications. We plan responsive layouts, useful content structures and enquiry journeys around your business goals—not just the appearance of the pages.",
+    heroSublineLink: { text: "SkyUp Digital Solutions in Bangalore", href: "/" },
     overview: [
-      "We blend strategy, design, development, and digital marketing expertise to build websites that look great and perform exceptionally well — SEO-friendly, mobile-responsive, secure, and scalable, customised to your business goals.",
-      "Lots of companies treat their website like a digital brochure. We think it should be a powerful marketing and sales vehicle — not just online, but a real part of your business goals.",
+      "From UI/UX planning and development to testing, launch and ongoing maintenance, we help businesses establish a professional online presence.",
+      "Search-friendly engineering, accessibility, performance and reliable enquiry flows are considered during the build; actual rankings and sales outcomes depend on several factors beyond website development.",
     ],
-    benefitsTitle: "Why your business needs professional web development",
+    benefitsTitle: "Benefits of Professional Web Development for Your Business",
     benefits: [
-      "Generate qualified leads",
-      "Improve search engine rankings",
-      "Increase customer trust",
-      "Enhance user experience",
-      "Improve conversion rates",
-      "Automate business processes",
-      "Support long-term business growth",
+      "Stronger Online Presence",
+      "Improved Search Engine Visibility",
+      "Qualified Lead Generation",
+      "Better User Experience",
+      "Mobile-Friendly Experience",
+      "Increased Brand Credibility",
+      "Scalable Website Solutions",
     ],
     offerings: {
-      title: "Our web development services in Bangalore",
+      title: "Website Development Solutions for Your Business",
+      subtitle: "A small professional website, an online catalogue and a login-based business platform solve different problems. The appropriate solution depends on the tasks customers need to complete, the information you maintain and your future plans.",
       points: [
-        {
-          title: "Custom Website Development",
-          desc: "Bespoke websites that reflect your goals, audience, and brand — fast, responsive, SEO-friendly, and built to bring in leads and conversions.",
-        },
-        {
-          title: "Corporate Website Development",
-          desc: "Credibility-first corporate sites that are easy to use, secure, and scalable, showcasing your services to potential clients.",
-        },
-        {
-          title: "E-Commerce Website Development",
-          desc: "Secure, functional storefronts built to convert — payment gateway integration, product management, and a smooth shopping experience.",
-        },
-        {
-          title: "Web Application Development",
-          desc: "CRMs, ERPs, customer portals, and dashboards that automate workflows and boost productivity — secure and built to grow with you.",
-        },
-        {
-          title: "ERP Development Solutions",
-          desc: "Systems that centralise and automate core operations — HR, inventory, accounting, procurement — with real-time business insights.",
-        },
-        {
-          title: "Learning Management Systems (LMS)",
-          desc: "Platforms to deliver, manage, and track online learning — course management, assessments, progress tracking, and certification.",
-        },
-        {
-          title: "Admin Panels & Business Dashboards",
-          desc: "Custom panels giving complete control over data, users, and processes, with real-time analytics and reporting.",
-        },
-        {
-          title: "Website Redesign",
-          desc: "Transform an outdated site into a modern, high-performing platform — better UX, SEO, loading speed, and conversion.",
-        },
-        {
-          title: "Progressive Web Apps (PWA)",
-          desc: "Apps combining the best of web and mobile — fast, offline-capable, with push notifications and a seamless cross-device experience.",
-        },
-        {
-          title: "Website Maintenance & Support",
-          desc: "Regular updates, security monitoring, bug fixes, backups, and performance optimisation to keep your site at its best.",
-        },
+        { title: "Business Websites and Service Pages", desc: "Present your company, services, locations, contact details and proof of expertise through clear navigation and dedicated pages. Suitable layouts make it easier for visitors to understand offerings and submit meaningful enquiries." },
+        { title: "eCommerce Website Development", desc: "Online stores may need product information, categories, search, cart, checkout, payment integrations, delivery information and order updates. The required features and operating costs should be agreed before implementation." },
+        { title: "Custom Web Applications", desc: "When customers or employees need logins, dashboards, bookings, record updates or workflow actions, a web application may be more suitable than a brochure-style website. It often requires backend systems, access permissions and ongoing support." },
+        { title: "Responsive Design and UI/UX", desc: "Design pages that work across phones, tablets and desktops. Clear menus, readable text, accessible controls and straightforward forms help visitors complete tasks without unnecessary friction." },
+        { title: "SEO-Friendly Web Development", desc: "Build a technical foundation with crawlable content, descriptive URLs, appropriate page headings, metadata, internal links, image optimisation and suitable rendering. Technical SEO supports discoverability but cannot guarantee higher rankings." },
+        { title: "Website Redesign and Maintenance", desc: "Improve an existing website's navigation, usability or design while reviewing current URLs and content. Redesign planning should include redirects, analytics, search visibility safeguards, backups, testing and a maintenance arrangement." },
       ],
     },
     whyChooseUs: {
-      title: "Why choose us for web development in Bangalore",
+      title: "Benefits of Professional Web Development",
       points: [
-        {
-          title: "Built for business growth",
-          desc: "We develop digital assets that support your marketing goals, increase conversions, and generate leads — not just websites.",
-        },
-        {
-          title: "Custom solutions",
-          desc: "Solutions matched to your brand, industry, and requirements rather than one-size-fits-all templates.",
-        },
-        {
-          title: "SEO-ready development",
-          desc: "SEO-friendly from the start — clean code, well-structured architecture, fast loading, and mobile responsiveness.",
-        },
-        {
-          title: "Mobile-first & responsive",
-          desc: "Your site works perfectly on every device, boosting engagement and conversions.",
-        },
-        {
-          title: "Easy content management",
-          desc: "CMS development that lets your team update images, pages, blogs, and content without technical expertise.",
-        },
-        {
-          title: "Transparent process & on-time delivery",
-          desc: "Clear communication, milestone tracking, and on-time delivery from start to finish.",
-        },
-        {
-          title: "Dedicated support & maintenance",
-          desc: "Ongoing support, maintenance, performance monitoring, and updates after launch.",
-        },
-        {
-          title: "Experienced team",
-          desc: "Designers, developers, SEO experts, and marketers in one team, blending creativity, technology, and strategy.",
-        },
+        { title: "Stronger Online Presence", desc: "Make your core business information, products and services accessible to people searching for or directly visiting your business online." },
+        { title: "Improved Search Engine Visibility", desc: "Give search engines a clearer, crawlable structure with useful service pages, descriptive navigation and well-managed technical signals; rankings still depend on relevance and other factors." },
+        { title: "Qualified Lead Generation", desc: "Make contact options easy to find and provide enquiry forms with appropriate questions so interested visitors can explain what they need." },
+        { title: "Better User Experience", desc: "Help visitors move through services, prices or product information and next steps with clear layouts, useful content and simple navigation." },
+        { title: "Mobile-Friendly Experience", desc: "Adapt content and forms to smartphones and tablets and verify real-device functionality before launch." },
+        { title: "Higher Sales Opportunities", desc: "For relevant eCommerce projects, offer a product-browsing and checkout journey; for service businesses, create clearer paths to consultation or quotation requests." },
+        { title: "Scalable Website Solutions", desc: "Plan page templates, integrations and architecture so the website can be maintained and extended as needs change, subject to technical and budget constraints." },
       ],
     },
+    processTitle: "How SkyUp Digital Solutions Plans and Develops Your Website",
     process: [
-      {
-        title: "Discovery & Requirements",
-        desc: "A workshop to understand your business, users, and technical needs. Deliverable: a project scope and technology recommendation document.",
-      },
-      {
-        title: "Strategy & Architecture",
-        desc: "Sitemap, information architecture, and tech stack defined, with benchmarks for integration, performance, and scalability before coding.",
-      },
-      {
-        title: "UX Design & Prototyping",
-        desc: "Figma wireframes refined with your feedback until interactions are intuitive, then high-fidelity visual design aligned to your brand.",
-      },
-      {
-        title: "Development & Integration",
-        desc: "Front-end and back-end built in concurrent sprints, with a staging environment from day one for ongoing feedback.",
-      },
-      {
-        title: "QA, Testing & Optimisation",
-        desc: "Cross-browser, cross-device, security, accessibility, and performance testing before launch. Bugs fixed, PageSpeed optimised.",
-      },
-      {
-        title: "Launch & Ongoing Support",
-        desc: "Safe, controlled deployment with rollback procedures, then uptime, performance, and security monitoring with tiered maintenance retainers.",
-      },
+      { title: "Understand the Business and Users", desc: "Discuss business objectives, intended visitors, existing website problems, page requirements and the actions visitors should complete." },
+      { title: "Plan Structure and Content", desc: "Prepare a sitemap, page priorities, wireframes, headings, key messages, imagery and enquiry paths before major build work." },
+      { title: "Design and Develop", desc: "Build responsive interfaces and agreed features; implement content, forms, essential integrations, accessibility considerations and technical SEO foundations." },
+      { title: "Test and Launch", desc: "Test mobile and desktop views, browser behaviour, form delivery, key user journeys, redirects, metadata, indexing signals, analytics and agreed acceptance criteria." },
+      { title: "Maintain and Improve", desc: "Agree who manages content updates, hosting, backups, software updates and support; use website analytics and customer feedback to prioritise further changes." },
     ],
-    // Testimonials removed pending real, attributable client quotes (EEAT).
-    // Do not add named clients or metrics that cannot be verified.
     testimonials: [],
-    faqTitle: "Frequently asked questions about web development in Bangalore",
+    webSolutions: {
+      title: "Which Website Solution Is Right for Your Business?",
+      intro: "These examples are illustrative application scenarios; they are not representations of completed SkyUp client projects.",
+      points: [
+        { title: "Business or Professional Services Website", desc: "A service-based business may benefit from separate service pages, coverage information, useful FAQs and clear quotation or appointment options." },
+        { title: "eCommerce Store", desc: "A retail brand may require searchable products, variant choices, payments, delivery information, customer support and post-purchase communication." },
+        { title: "Custom Web Application", desc: "A business requiring staff logins, dashboards, workflow approvals or personalised customer records may need a dedicated web application with ongoing technical maintenance." },
+      ],
+    },
+    webMeasurement: {
+      title: "How We Measure Website Performance",
+      body: "Success should be assessed against the agreed website purpose. Relevant measures can include form submissions, qualified enquiries, click-to-call events, completed purchases, mobile usability, key user-path completion, page indexing and Core Web Vitals.\n\nWhere field data is available, review Largest Contentful Paint (LCP), Interaction to Next Paint (INP) and Cumulative Layout Shift (CLS). Website metrics should be linked to business outcomes where practical, not treated as results on their own.",
+    },
+    faqTitle: "Frequently Asked Questions About Web Development",
     faqs: [
-      {
-        q: "What are web development services?",
-        a: "Designing, developing, and maintaining websites to help businesses establish a strong online presence.",
-      },
-      {
-        q: "How much does website development cost in Bangalore?",
-        a: "It varies based on features, design complexity, and functionality. Contact us for a customised quote.",
-      },
-      {
-        q: "How long does it take to develop a website?",
-        a: "A standard business website typically takes 2-6 weeks, depending on requirements and revisions.",
-      },
-      {
-        q: "Why is web development important?",
-        a: "A professionally developed website attracts visitors, generates leads, improves credibility, and supports growth.",
-      },
-      {
-        q: "Do you provide custom web development?",
-        a: "Yes — solutions tailored to your business goals, industry, and customer needs.",
-      },
-      {
-        q: "Will my website be mobile-friendly?",
-        a: "Absolutely. All our websites are fully responsive and optimised for desktop, tablet, and mobile.",
-      },
-      {
-        q: "Do you offer CMS web development?",
-        a: "Yes — we build on CMS platforms like WordPress so you can easily manage and update content.",
-      },
-      {
-        q: "Is SEO included in web development?",
-        a: "Yes — we follow SEO best practices, including optimised structure, fast loading, and mobile responsiveness.",
-      },
-      {
-        q: "Can you redesign my existing website?",
-        a: "Yes — we modernise existing sites to improve performance, user experience, and conversions.",
-      },
-      {
-        q: "Why choose your web development company in Bangalore?",
-        a: "We build SEO-friendly, conversion-focused websites that combine great design, performance, and business strategy.",
-      },
+      { q: "What is the difference between a website and a web application?", a: "A website mainly presents information and allows visitors to browse, enquire or shop. A web application usually provides more interactive functions such as logins, dashboards, record management or user-specific workflows." },
+      { q: "What makes a website SEO-friendly?", a: "An SEO-friendly website provides accessible, crawlable pages, useful content structure, descriptive URLs, internal links, sensible metadata, mobile usability and appropriate technical signals." },
+      { q: "Can SkyUp redesign my existing website?", a: "Website redesign is included in the service scope. A redesign should begin by assessing existing content, useful pages, current URLs, traffic and conversion paths, followed by a migration and testing plan." },
+      { q: "Do I need a website or a mobile app?", a: "A responsive website is often suitable when people mainly discover information or make occasional enquiries. A mobile app may be useful for frequent personalised interactions, device features or repeat workflows." },
+      { q: "Can my website accept online orders or payments?", a: "An eCommerce website can be planned to include products, cart, checkout and payment integrations. Exact payment providers, fees, security responsibilities and operating features should be confirmed during scoping." },
+      { q: "Will a new website automatically generate more leads?", a: "No. A clear website can help visitors convert, but lead volume also depends on demand, search and advertising visibility, offer quality, customer trust and follow-up." },
+      { q: "How long does website development take?", a: "The timeline depends on page count, content readiness, integrations, custom features, testing and approval cycles. A project schedule should be agreed after requirements are understood." },
+      { q: "Who maintains the website after launch?", a: "Maintenance responsibility should be documented in the project agreement, including hosting, backups, security updates, content changes, support levels and ownership of website accounts and assets." },
     ],
     cta: {
-      title: "Ready to build something great?",
-      subtitle:
-        "Looking for web development services in Bangalore? Get a free consultation and a no-charge estimate based on your business goals.",
+      title: "Discuss Your Web Development Requirements With SkyUp Digital Solutions",
+      subtitle: "Whether you need a new business website, an online store, a redesign or a custom web application, tell us what your visitors need to do and which problems your current setup cannot solve. We can discuss an appropriate approach, key requirements and the next steps for a project proposal.",
+      ctaLabel: "Request a Web Development Consultation",
     },
     related: [
       {
@@ -1970,23 +1800,24 @@ export const SERVICES = [
 // Consumed by pages/+Head.jsx (SSR) and pages/+Layout.jsx (client navigation).
 export const SERVICE_META = {
   "web-development": {
-    title: "Web Development Company in Bangalore | Skyup Digital Solutions",
+    title: "Web Development Company in Bangalore | SkyUp Digital Solutions",
     description:
-      "Custom websites, e-commerce, CMS and web apps built in Bangalore — fast, SEO-friendly, mobile-responsive, and conversion-focused. Get a free estimate.",
+      "SkyUp Digital Solutions in Bangalore is a web development company, offering custom, responsive, and SEO-friendly websites to attract customers and grow your business.",
   },
   seo: {
-    title: "SEO Company in Bangalore | Skyup Digital Solutions",
+    title: "SEO Services in Bangalore | SkyUp Digital Solutions",
     description:
-      "Results-driven SEO in Bangalore — technical SEO, content, and link building that grow organic traffic and qualified leads. No lock-in. Free SEO audit.",
+      "SkyUp Digital Solutions in Bangalore offers expert SEO services, including technical SEO, local SEO, and link building to improve rankings, traffic, and leads.",
   },
   "performance-marketing": {
-    title: "PPC Company in Bangalore | Google & Meta Ads | Skyup",
-    description: "Skyup is a results-driven PPC company in Bangalore. Google Ads, Meta & LinkedIn campaigns managed for real leads — full tracking, weekly optimisation, free audit.",
+    title: "Performance Marketing Services in Bangalore | SkyUp",
+    description:
+      "SkyUp Digital Solutions in Bangalore, offers performance marketing services including Google, Meta and LinkedIn Ads, to boost qualified leads and sales.",
   },
   "social-media-marketing": {
-    title: "Social Media Marketing Agency in Bangalore | Skyup",
+    title: "Social Media Marketing Services in Bangalore | SkyUp Digital Solutions",
     description:
-      "Social media marketing in Bangalore — strategy, content, reels, community management, and paid social that turn followers into leads. Free social audit.",
+      "SkyUp Digital Solutions in Bangalore offers social media marketing services to boost brand awareness, audience engagement, qualified leads, and business growth.",
   },
   "ai-automation": {
     title: "AI & Machine Learning Company in Bangalore | Skyup Digital Solutions",
