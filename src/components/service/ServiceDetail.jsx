@@ -10,8 +10,7 @@
 
 import React from "react";
 import { usePageContext } from "vike-react/usePageContext";
-import { useConfig } from "vike-react/useConfig";
-import { SERVICES, SERVICE_META } from "@/data/services";
+import { SERVICES } from "@/data/services";
 import {
   ArrowLeft,
   EyeOff,
@@ -63,16 +62,8 @@ const CONTACT = "/contact";
 
 export default function ServiceDetail() {
   const { routeParams } = usePageContext();
-  const config = useConfig();
   const slug = routeParams?.slug;
   const service = SERVICES.find((s) => s.slug === slug);
-
-  // Set the page title via vike's config system so it works on both
-  // server-side render and client-side navigation/hydration.
-  const meta = slug && SERVICE_META[slug];
-  if (meta) {
-    config({ title: meta.title });
-  }
 
   if (!service) {
     return (
