@@ -69,6 +69,7 @@ export default function DemoHero({
   title,
   tagline,
   subtitle,
+  subtitleLink,
   primaryCta,
   secondaryCta,
   accentColor = "#6366f1",
@@ -120,9 +121,24 @@ export default function DemoHero({
             </p>
           )}
 
-          {/* Sub-headline */}
+          {/* Sub-headline — with optional bold internal link */}
           <p className="mt-5 max-w-3xl text-[16px] leading-relaxed text-white/80 sm:text-[18px]">
-            {subtitle}
+            {subtitleLink && subtitle?.includes(subtitleLink.text)
+              ? (() => {
+                  const idx = subtitle.indexOf(subtitleLink.text);
+                  const before = subtitle.slice(0, idx);
+                  const after = subtitle.slice(idx + subtitleLink.text.length);
+                  return (
+                    <>
+                      {before}
+                      <a href={subtitleLink.href} className="font-bold text-white no-underline hover:underline">
+                        {subtitleLink.text}
+                      </a>
+                      {after}
+                    </>
+                  );
+                })()
+              : subtitle}
           </p>
 
           {/* CTA buttons */}
