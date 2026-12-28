@@ -116,8 +116,9 @@ export const SERVICES = [
       { q: "Do you offer maintenance after launch?", a: "Yes — we include 30 days of free support after launch, with ongoing maintenance and enhancement plans available." },
     ],
     cta: {
-      title: "Request a Custom Software Consultation",
-      subtitle: "Tell us how your team works, which problems matter most and what success should look like. We can discuss an appropriate approach, key requirements and the next steps for your project.",
+      title: "Discuss Your Custom Software Development Requirements",
+      subtitle: "Tell SkyUp Digital Solutions what your team does today, where the process is difficult and what an improved system should accomplish. We can discuss possible approaches, the information needed for scoping and the next step towards a project proposal.",
+      ctaLabel: "Request a Custom Software Consultation",
     },
     related: [
       { slug: "web-development", desc: "Build a professional website that works alongside your custom software." },
