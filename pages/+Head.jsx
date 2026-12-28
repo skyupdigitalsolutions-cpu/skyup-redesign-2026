@@ -16,29 +16,34 @@ const TWITTER_HANDLE = "@skyupdigital";
 export default function Head() {
   const { config, urlPathname = "/" } = usePageContext();
 
-  // Resolve per-page title/description/image for dynamic routes.
+  // Resolve per-page title/description/image.
+  // Static pages use config.title from their +config.js.
+  // Dynamic routes (service/blog/work slugs) and pages whose title was
+  // removed from +config.js to prevent inheritance are handled here.
   let pageTitle = config?.title || null;
   let description = config?.metaDescription || "";
   let ogImage = DEFAULT_OG_IMAGE;
-  // Track whether a dynamic route override was applied (service/blog/work slug).
-  let dynamicOverride = false;
 
   const serviceMatch = urlPathname.match(/^\/service\/([^/]+?)\/?$/);
+  const serviceListMatch = urlPathname.match(/^\/service\/?$/);
   const blogMatch = urlPathname.match(/^\/blog\/([^/]+?)\/?$/);
   const workMatch = urlPathname.match(/^\/work\/([^/]+?)\/?$/);
 
   if (serviceMatch && SERVICE_META[serviceMatch[1]]) {
+    // Per-service detail page
     const m = SERVICE_META[serviceMatch[1]];
     pageTitle = m.title;
     description = m.description;
-    dynamicOverride = true;
+  } else if (serviceListMatch && !pageTitle) {
+    // Service listing page (title removed from +config.js to prevent inheritance)
+    pageTitle = "Our Services | Skyup Digital Solutions — Bangalore";
+    description = description || "Explore Skyup's services — web development, SEO, performance marketing, social media, AI automation, video editing, UI/UX design, and branding.";
   } else if (blogMatch) {
     const blog = BLOGS.find((b) => b.slug === blogMatch[1]);
     if (blog) {
       pageTitle = `${blog.title.trim()} | Skyup Digital Solutions`;
       description = blog.description || description;
       if (blog.image) ogImage = blog.image;
-      dynamicOverride = true;
     }
   } else if (workMatch) {
     const work = CASE_STUDIES.find((w) => w.slug === workMatch[1]);
@@ -46,7 +51,6 @@ export default function Head() {
       pageTitle = `${work.title} | Case Study | Skyup Digital Solutions`;
       description = work.summary || description;
       if (work.image) ogImage = work.image.startsWith("http") ? work.image : `${SITE}${work.image}`;
-      dynamicOverride = true;
     }
   }
 
