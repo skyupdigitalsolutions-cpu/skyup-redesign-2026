@@ -16,25 +16,29 @@ const TWITTER_HANDLE = "@skyupdigital";
 export default function Head() {
   const { config, urlPathname = "/" } = usePageContext();
 
-  // Resolve per-page title/description/image for dynamic routes that have no +config.
+  // Resolve per-page title/description/image for dynamic routes.
   let pageTitle = config?.title || null;
   let description = config?.metaDescription || "";
   let ogImage = DEFAULT_OG_IMAGE;
+  // Track whether a dynamic route override was applied (service/blog/work slug).
+  let dynamicOverride = false;
 
-  const serviceMatch = urlPathname.match(/^\/service\/([^/]+)$/);
-  const blogMatch = urlPathname.match(/^\/blog\/([^/]+)$/);
-  const workMatch = urlPathname.match(/^\/work\/([^/]+)$/);
+  const serviceMatch = urlPathname.match(/^\/service\/([^/]+?)\/?$/);
+  const blogMatch = urlPathname.match(/^\/blog\/([^/]+?)\/?$/);
+  const workMatch = urlPathname.match(/^\/work\/([^/]+?)\/?$/);
 
   if (serviceMatch && SERVICE_META[serviceMatch[1]]) {
     const m = SERVICE_META[serviceMatch[1]];
     pageTitle = m.title;
     description = m.description;
+    dynamicOverride = true;
   } else if (blogMatch) {
     const blog = BLOGS.find((b) => b.slug === blogMatch[1]);
     if (blog) {
       pageTitle = `${blog.title.trim()} | Skyup Digital Solutions`;
       description = blog.description || description;
       if (blog.image) ogImage = blog.image;
+      dynamicOverride = true;
     }
   } else if (workMatch) {
     const work = CASE_STUDIES.find((w) => w.slug === workMatch[1]);
@@ -42,6 +46,7 @@ export default function Head() {
       pageTitle = `${work.title} | Case Study | Skyup Digital Solutions`;
       description = work.summary || description;
       if (work.image) ogImage = work.image.startsWith("http") ? work.image : `${SITE}${work.image}`;
+      dynamicOverride = true;
     }
   }
 
@@ -68,8 +73,10 @@ export default function Head() {
         }}
       />
 
-      {/* Title for pages without a +config title (service & blog routes) */}
-      {pageTitle && !config?.title && <title>{pageTitle}</title>}
+      {/* Title — dynamic routes (service/blog/work) override the parent +config title */}
+      {pageTitle && (dynamicOverride || !config?.title) && (
+        <title>{pageTitle}</title>
+      )}
 
       {description && <meta name="description" content={description} />}
       {config?.keywords && <meta name="keywords" content={config.keywords} />}
