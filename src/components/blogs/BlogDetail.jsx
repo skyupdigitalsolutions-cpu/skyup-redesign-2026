@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { usePageContext } from "vike-react/usePageContext";
+import { useConfig } from "vike-react/useConfig";
 import { BLOGS, getAuthor } from "@/data/blogs";
 import { ArrowLeftIcon } from "lucide-react";
 import Header from "../Header";
@@ -40,8 +41,14 @@ const TOC_TYPES = new Set(["h2", "h3", "h4", "h5", "h6"]);
 
 export default function BlogDetail() {
   const { routeParams } = usePageContext();
+  const config = useConfig();
   const slug = routeParams?.slug;
   const blog = BLOGS.find((b) => b.slug === slug);
+
+  // Set the page title via vike's config system for client-side hydration.
+  if (blog) {
+    config({ title: `${blog.title.trim()} | Skyup Digital Solutions` });
+  }
 
   const sections = blog?.sections?.length ? blog.sections : [];
 
